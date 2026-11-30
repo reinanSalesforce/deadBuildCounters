@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #100e0b;
+  --color-panel: #1a1712;
+  --color-raised: #242019;
+  --color-line: #373127;
+  --color-cream: #efe8da;
+  --color-muted: #a89f8e;
+  --color-mint: #7fe3bd;
+  --color-gold: #f4d35e;
+  --font-display: 'Bahnschrift', 'Oswald', 'Segoe UI', system-ui, sans-serif;
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  body {
+    background:
+      radial-gradient(1000px 500px at 50% -150px, rgb(127 227 189 / 0.14), transparent 70%),
+      var(--color-ink);
+    background-repeat: no-repeat;
+    color: var(--color-cream);
+  }
+  button, summary { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-mint); outline-offset: 2px; }
+}
+
+@layer components {
+  /* Cores das três categorias da loja do jogo. */
+  .weapon { --c: #c97a22; --bg: #e8c999; --dark: #4a3620; --head: #9b6a2f; }
+  .vitality { --c: #5c9a1e; --bg: #c4dc9a; --dark: #2f3d1f; --head: #5f7d32; }
+  .spirit { --c: #9b5fc4; --bg: #cdb4d9; --dark: #442f4c; --head: #935a9f; }
+
+  /* Canto colorido com o nível do item. */
+  .tier-corner { clip-path: polygon(0 0, 100% 0, 100% 100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}

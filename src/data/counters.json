@@ -1,0 +1,2420 @@
+{
+ "videoUrl": "https://www.youtube.com/watch?v=-lEyasEsFZg",
+ "universal": [
+  {
+   "name": "Cursed Relic",
+   "note": "Desabilita qualquer herói."
+  },
+  {
+   "name": "Unstoppable",
+   "note": "Deixa você imune a controles."
+  }
+ ],
+ "heroes": [
+  {
+   "hero": "Abrams",
+   "seconds": 40,
+   "summary": "Tanque de controle e cura, com muito soco.",
+   "tips": [
+    "Combo dele: ombrada + soco pesado. Com redução de malefício o stun acaba antes e você consegue aparar.",
+    "Pare o Abrams cedo: faça os counters o quanto antes."
+   ],
+   "groups": [
+    {
+     "category": "melee",
+     "items": [
+      {
+       "name": "Rebuttal",
+       "note": "Ao aparar o soco, você se cura e causa mais dano nele."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Anticura mais barata; faça o mais cedo possível."
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura e dano por vida máxima."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Anticura de fim de jogo."
+      },
+      {
+       "name": "Inhibitor",
+       "note": "Anticura de fim de jogo."
+      },
+      {
+       "name": "Crippling Headshot",
+       "note": "Anticura de fim de jogo."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Reactive Barrier",
+       "note": "Ativa a barreira quando você leva a ombrada."
+      },
+      {
+       "name": "Debuff Reducer",
+       "note": "Opção barata para encurtar o stun."
+      },
+      {
+       "name": "Weighted Shots",
+       "note": "Também dá resistência a malefícios."
+      },
+      {
+       "name": "Blood Tribute",
+       "note": "Também dá resistência a malefícios."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Apollo",
+   "seconds": 153,
+   "summary": "Herói espiritual, muito móvel e de dano em rajada.",
+   "tips": [
+    "Ele depende de usar habilidades em sequência: tudo que interrompe é muito forte.",
+    "Um pouco de anticura ajuda, mas não é o foco."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Impede a 1, a 3 e a 4 dele."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Silencia e corta o spam de habilidades."
+      },
+      {
+       "name": "Silencer",
+       "note": "Silencia e corta o spam de habilidades."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Restorative Locket",
+       "note": "Acumula rápido porque ele conjura várias vezes."
+      },
+      {
+       "name": "Counterspell",
+       "note": "Anula a 2 e a ultimate quando ele vier em você."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Baba",
+   "seconds": 257,
+   "summary": "Linha de frente tanque, com dano espiritual e anti-espírito.",
+   "tips": [
+    "O vídeo comenta que ela tinha acabado de ser enfraquecida."
+   ],
+   "groups": [
+    {
+     "category": "melee",
+     "items": [
+      {
+       "name": "Rebuttal",
+       "note": "Se ela ainda estiver socando com a 2."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Tira o debuff da 1; ela perde o poder espiritual roubado."
+      },
+      {
+       "name": "Counterspell",
+       "note": "Contra a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Indomitable",
+       "note": "Alternativa contra a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "damage",
+     "items": [
+      {
+       "name": "Toxic Bullets",
+       "note": "Ela costuma comprar muita vida."
+      },
+      {
+       "name": "Tankbuster",
+       "note": "Dano baseado na vida dela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Bebop",
+   "seconds": 330,
+   "summary": "Tem várias builds; o vídeo considera a de bomba, a mais comum.",
+   "tips": [
+    "A 1 e a 3 dele também curam, então anticura ajuda."
+   ],
+   "groups": [
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Reactive Barrier",
+       "note": "Ativa na 1 e na 3 dele."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra a build de bomba."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Use na hora da explosão da bomba."
+      },
+      {
+       "name": "Dispel Magic",
+       "note": "Remove a bomba presa em você."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Toxic Bullets",
+       "note": "Corta a cura do kit dele."
+      },
+      {
+       "name": "Healbane",
+       "note": "Corta a cura do kit dele."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Billy",
+   "seconds": 417,
+   "summary": "Tanque de cura e soco, parecido com o Abrams.",
+   "tips": [
+    "Mantenha o máximo de distância.",
+    "Quando a 3 (Alterado) estiver ativa, não troque: fuja e deixe ele gastar a recarga."
+   ],
+   "groups": [
+    {
+     "category": "melee",
+     "items": [
+      {
+       "name": "Rebuttal",
+       "note": "Apare os socos."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Anticura, como contra o Abrams.",
+       "inferred": true
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura, como contra o Abrams.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Segura a investida dele."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Para não tomar a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "escape",
+     "items": [
+      {
+       "name": "Sprint Boots",
+       "note": "Mais velocidade para manter distância."
+      },
+      {
+       "name": "Extra Stamina",
+       "note": "Mais esquivas."
+      },
+      {
+       "name": "Warp Stone",
+       "note": "Teleporte para sair de perto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Calico",
+   "seconds": 460,
+   "summary": "Assassina de rajada focada em movimentação.",
+   "tips": [
+    "Ela quase não tem controle: priorize defesa espiritual."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Interrompe a 2, a 3 e a 4."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Impede o uso de habilidades."
+      },
+      {
+       "name": "Knockdown",
+       "note": "Impede o uso de habilidades."
+      },
+      {
+       "name": "Focus Lens",
+       "note": "Muito forte para travá-la."
+      },
+      {
+       "name": "Arctic Blast",
+       "note": "O \"gelinho\" mostrado na tela.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Celeste",
+   "seconds": 508,
+   "summary": "Voa e bate forte com dano espiritual extra.",
+   "tips": [
+    "Com a 1 ativa, cada tiro dela causa dano espiritual extra."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Desativa a movimentação."
+      },
+      {
+       "name": "Knockdown",
+       "note": "Tira ela do alto."
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Permite sair de perto enquanto ela não atira."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Remove o debuff da 1."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Deadman Danny",
+   "seconds": 561,
+   "summary": "Voa e causa muito dano espiritual explosivo e em área.",
+   "tips": [
+    "Lute em locais fechados; ele quer céu aberto."
+   ],
+   "groups": [
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Reactive Barrier",
+       "note": "Segunda barreira, se ele for um problema."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Impede que fique voando."
+      },
+      {
+       "name": "Knockdown",
+       "note": "Derruba do ar."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Anula a queda quando ele usar a cabeçada."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Drifter",
+   "seconds": 606,
+   "summary": "Tem build de soco, espiritual e de bala.",
+   "tips": [
+    "Nunca fique sozinho: em dupla ele perde muito potencial.",
+    "Veja a build dele antes de escolher a defesa. Armadura de Placas não compensa tanto."
+   ],
+   "groups": [
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Remove a marca da 2.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Metal Skin",
+       "note": "Contra build balística; melhor que a defesa comum."
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Desarma a build de bala."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Dynamo",
+   "seconds": 667,
+   "summary": "Suporte de mobilidade, cura e muito controle.",
+   "tips": [
+    "Joguem bem separados por causa da ultimate.",
+    "Ele é um alvo grande: puna quando avançar demais."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Corte a cura primeiro."
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura."
+      },
+      {
+       "name": "Decay",
+       "note": "Anticura ativa."
+      },
+      {
+       "name": "Inhibitor",
+       "note": "Anticura cara."
+      },
+      {
+       "name": "Crippling Headshot",
+       "note": "Anticura cara."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Tira a movimentação."
+      },
+      {
+       "name": "Knockdown",
+       "note": "Interrompe a ultimate."
+      },
+      {
+       "name": "Cursed Relic",
+       "note": "Interrompe a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Unstoppable",
+       "note": "Para não ser pego pela ultimate.",
+       "inferred": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Graves",
+   "seconds": 724,
+   "summary": "Kit simples, invoca zumbis e não tem mobilidade.",
+   "tips": [
+    "Foque nela: sem escape, morre fácil."
+   ],
+   "groups": [
+    {
+     "category": "damage",
+     "items": [
+      {
+       "name": "Monster Rounds",
+       "note": "Dano extra nos zumbis, que não contam como heróis."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Contra build de ataque básico."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Reactive Barrier",
+       "note": "Pise na fenda e ganhe o escudo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Grey Talon",
+   "seconds": 787,
+   "summary": "Herói espiritual que voa.",
+   "tips": [
+    "Quando ele voar, use o Rusted Barrel: dura mais que o voo e anula o dano das balas."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Rusted Barrel",
+       "note": "Use assim que ele voar."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Ajuda, mas não é essencial (o voo é curto)."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      },
+      {
+       "name": "Enchanter's Emblem",
+       "note": "Muito bom contra ele."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Haze",
+   "seconds": 866,
+   "summary": "Assassina de dano balístico.",
+   "tips": [
+    "Jogue junto: ela procura alvos sozinhos."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Rusted Barrel",
+       "note": "Reduz a taxa de disparo e a resistência dela.",
+       "inferred": true
+      },
+      {
+       "name": "Suppressor",
+       "note": "Se você causa dano espiritual constante."
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Para completamente os tiros."
+      },
+      {
+       "name": "Metal Skin",
+       "note": "Imunidade às balas."
+      },
+      {
+       "name": "Weapon Shielding",
+       "note": "Muito bom."
+      },
+      {
+       "name": "Return Fire",
+       "note": "Bom no começo se você for mais tanque; troque depois."
+      },
+      {
+       "name": "Plated Armor",
+       "note": "Dificulta ela te acertar."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Reduz a taxa de disparo dela."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Interrompe a ultimate se ela não tiver imunidade."
+      },
+      {
+       "name": "Cursed Relic",
+       "note": "Desativa a Haze."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Zera os acúmulos de dano em você."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Reactive Barrier",
+       "note": "Ela abre a troca com a adaga."
+      },
+      {
+       "name": "Warp Stone",
+       "note": "Sai de perto e ganha resistência."
+      },
+      {
+       "name": "Indomitable",
+       "note": "Para não ficar presa na adaga."
+      },
+      {
+       "name": "Ethereal Shift",
+       "note": "Use durante a ultimate dela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Holliday",
+   "seconds": 1000,
+   "summary": "Salta e lança apetrechos; geralmente build espiritual.",
+   "tips": [
+    "Se for build de bala, evite trocar com ela em campo aberto."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Tira a movimentação dos saltos.",
+       "inferred": true
+      },
+      {
+       "name": "Knockdown",
+       "note": "Boa opção."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Contra build espiritual."
+      },
+      {
+       "name": "Silencer",
+       "note": "Versão por tiro."
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Contra build de bala.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Anula a ultimate se você tiver reflexo."
+      },
+      {
+       "name": "Indomitable",
+       "note": "Escapa da ultimate sem precisar pensar."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Bullet Resilience",
+       "note": "Se ela for de build balística."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Infernus",
+   "seconds": 1052,
+   "summary": "Bala e espiritual; o dano vem da queimadura (3).",
+   "tips": [
+    "Qualquer resistência a malefícios encurta a queimadura."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "O dano dele depende de acertar tiros."
+      },
+      {
+       "name": "Plated Armor",
+       "note": "Dificulta os tiros."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Reduz a taxa de disparo, mesmo por ricochete."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Tira a movimentação."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Impede o avanço."
+      },
+      {
+       "name": "Knockdown",
+       "note": "Impede o avanço."
+      },
+      {
+       "name": "Capacitor",
+       "note": "Impede o avanço."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Remove a queimadura."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Debuff Reducer",
+       "note": "A queimadura dura menos."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Mais pela resistência a malefícios."
+      },
+      {
+       "name": "Cheat Death",
+       "note": "Para não morrer queimando."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Ivy",
+   "seconds": 1176,
+   "summary": "Suporte com muita cura.",
+   "tips": [
+    "O foco principal é anticura.",
+    "Se ela cancelar a ultimate no ar para gastar a 3, vira alvo fácil."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura."
+      },
+      {
+       "name": "Inhibitor",
+       "note": "Anticura."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Anticura."
+      },
+      {
+       "name": "Crippling Headshot",
+       "note": "Anticura."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Derruba durante a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Se for build de bala."
+      },
+      {
+       "name": "Suppressor",
+       "note": "Se for build de bala."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Se for build de bala."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Kelvin",
+   "seconds": 1229,
+   "summary": "Suporte de cura e gelo.",
+   "tips": [
+    "O principal é cortar a cura dele."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Faça vários itens anticura."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Derruba da ponte de gelo."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Lady Geist",
+   "seconds": 1247,
+   "summary": "Muito dano espiritual e muita cura.",
+   "tips": [
+    "O ponto principal é impedir a ultimate."
+   ],
+   "groups": [
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "O vídeo diz apenas \"anticura\"; este é o mais barato.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Silence Wave",
+       "note": "Impede a ultimate."
+      },
+      {
+       "name": "Focus Lens",
+       "note": "Impede a ultimate."
+      },
+      {
+       "name": "Cursed Relic",
+       "note": "Impede a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Remove a 2 (drenagem) de você."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Lash",
+   "seconds": 1295,
+   "summary": "Quer estar sempre voando.",
+   "tips": [
+    "Impeça a mobilidade e derrube quando ele estiver no alto."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Derruba do ar."
+      },
+      {
+       "name": "Slowing Hex",
+       "note": "Corta a mobilidade."
+      },
+      {
+       "name": "Phantom Strike",
+       "note": "Alcança e puxa para baixo."
+      },
+      {
+       "name": "Silencer",
+       "note": "Reduz o poder espiritual dele."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      },
+      {
+       "name": "Enchanter's Emblem",
+       "note": "Ajuda bastante."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "McGinnis",
+   "seconds": 1318,
+   "summary": "Pode ir de bala, espiritual ou ultimate.",
+   "tips": [
+    "Ela cura muito com a 2 em qualquer build."
+   ],
+   "groups": [
+    {
+     "category": "damage",
+     "items": [
+      {
+       "name": "Monster Rounds",
+       "note": "Derruba as torretas mais rápido."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "O vídeo diz apenas \"anticura\"; este é o mais barato.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Contra build de bala.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Interrompe a ultimate."
+      },
+      {
+       "name": "Cursed Relic",
+       "note": "Interrompe a ultimate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Mina",
+   "seconds": 1376,
+   "summary": "Espiritual, com muita movimentação e pouca vida base.",
+   "tips": [
+    "Focar nela é uma boa jogada.",
+    "Se você é frágil e a ultimate dela mira em você, Ethereal Shift é obrigatório."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Tira a movimentação."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Tira a movimentação."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Ethereal Shift",
+       "note": "Contra a ultimate; essencial para heróis frágeis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Mirage",
+   "seconds": 1423,
+   "summary": "Muito dano de bala; quer ativar a passiva.",
+   "tips": [
+    "Counters do Infernus também servem.",
+    "A 1 incomoda mais no começo; a 3 no fim de jogo."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Plated Armor",
+       "note": "O principal."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Combina com a armadura."
+      },
+      {
+       "name": "Metal Skin",
+       "note": "Para não tomar as balas."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Remove a 1 e a 3."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Trava os avanços dele."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Mo & Krill",
+   "seconds": 1467,
+   "summary": "Cura e controle, com vida base enorme.",
+   "tips": [
+    "Counterspell exige prever a ultimate; prefira Indomitable."
+   ],
+   "groups": [
+    {
+     "category": "damage",
+     "items": [
+      {
+       "name": "Toxic Bullets",
+       "note": "Dano pela vida máxima."
+      },
+      {
+       "name": "Tankbuster",
+       "note": "Dano pela vida."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Explode alvos com muita vida."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "O vídeo diz apenas \"anticura\"; este é o mais barato.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Reactive Barrier",
+       "note": "Anticontrole."
+      },
+      {
+       "name": "Indomitable",
+       "note": "Muito bom contra a ultimate."
+      },
+      {
+       "name": "Debuff Reducer",
+       "note": "A ultimate dura menos."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Só se conseguir prever."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Nurse Harrow",
+   "seconds": 1533,
+   "summary": "Cura absurda e sem mobilidade.",
+   "tips": [
+    "Foque muito nela."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Some toda a anticura possível."
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura."
+      },
+      {
+       "name": "Decay",
+       "note": "Anticura ativa."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Anticura."
+      },
+      {
+       "name": "Inhibitor",
+       "note": "Anticura."
+      },
+      {
+       "name": "Crippling Headshot",
+       "note": "Anticura."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Derruba durante a ultimate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Paige",
+   "seconds": 1557,
+   "summary": "Foco em escudos, com habilidade impossível de impedir.",
+   "tips": [
+    "Foque nela para que gaste escudos e itens ativos em si mesma."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Silence Wave",
+       "note": "Impede que jogue."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Reactive Barrier",
+       "note": "Ajuda contra o controle dela."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Para não tomar a 3."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Paradox",
+   "seconds": 1628,
+   "summary": "Muito dano na carabina (3), além de parede e granada.",
+   "tips": [
+    "Não lute em cima da granada (1): ela amplifica muito o dano."
+   ],
+   "groups": [
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Recarrega quase sempre a tempo da próxima carabina."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Atravesse a parede sem sofrer o efeito."
+      },
+      {
+       "name": "Dispel Magic",
+       "note": "Remove o efeito da parede ou da granada."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Pocket",
+   "seconds": 1672,
+   "summary": "Totalmente espiritual e móvel.",
+   "tips": [
+    "Quando ele usar a maleta ou a capa, é hora de atacar.",
+    "Se a barragem acertar 2 ou mais vezes, ele fica muito mais forte: não lute."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Interrompe a mobilidade."
+      },
+      {
+       "name": "Silencer",
+       "note": "Impede que entre na maleta."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Silencia."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Divine Barrier",
+       "note": "Remove a ultimate dele; no fim de jogo é essencial."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Rat King",
+   "seconds": 1753,
+   "summary": "Bala e muita defesa e vida.",
+   "tips": [
+    "Se você é de bala, evite trocar enquanto ele estiver com a armadura (3).",
+    "Nunca lute dentro da bandeira (ultimate)."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Weapon Shielding",
+       "note": "Itens antibala em geral.",
+       "inferred": true
+      },
+      {
+       "name": "Bullet Resilience",
+       "note": "Itens antibala em geral.",
+       "inferred": true
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Muito forte."
+      }
+     ]
+    },
+    {
+     "category": "damage",
+     "items": [
+      {
+       "name": "Stalker",
+       "note": "Remove defesas."
+      },
+      {
+       "name": "Crippling Headshot",
+       "note": "Remove defesas."
+      },
+      {
+       "name": "Bullet Resist Shredder",
+       "note": "Remove defesas."
+      },
+      {
+       "name": "Tankbuster",
+       "note": "Dano pela vida."
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Dano pela vida máxima."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Pune quem tem muita vida."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Rem",
+   "seconds": 1826,
+   "summary": "Cura muito e usa a cura como mobilidade.",
+   "tips": [
+    "Foque nele no meio do jogo: ele junta muitas caixas e dá muitas almas."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Impede o Rem de pular no aliado.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Corte a cura."
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Corte a cura."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Corte a cura."
+      },
+      {
+       "name": "Decay",
+       "note": "Corte a cura."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Use quando ele soltar a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "damage",
+     "items": [
+      {
+       "name": "Monster Rounds",
+       "note": "Na rota, porque a 3 fortalece as tropas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Seven",
+   "seconds": 1896,
+   "summary": "Build mista que vira build de ultimate.",
+   "tips": [
+    "Contra build de ultimate, tenham duas Knockdown no time (ele costuma ficar imune à primeira)."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Derruba durante a ultimate."
+      },
+      {
+       "name": "Cursed Relic",
+       "note": "Cancela a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Tira a 2; opção mais segura."
+      },
+      {
+       "name": "Counterspell",
+       "note": "Alternativa para a 2."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Ele costuma comprar roubo de vida.",
+       "inferred": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Shiv",
+   "seconds": 1950,
+   "summary": "Muita cura no kit e nos itens.",
+   "tips": [
+    "Não lute quando a fúria estiver cheia.",
+    "Evite corredores: acertando 2 ou mais alvos ele reinicia a investida."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Anticura até o talo."
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura."
+      },
+      {
+       "name": "Spirit Burn",
+       "note": "Anticura."
+      },
+      {
+       "name": "Inhibitor",
+       "note": "Anticura."
+      },
+      {
+       "name": "Crippling Headshot",
+       "note": "Anticura."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Corta a 2 e a 3."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Contra a build de bala."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Debuff Reducer",
+       "note": "Resistência a malefícios contra as facas.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Silver",
+   "seconds": 2021,
+   "summary": "Atiradora que se transforma em lobo.",
+   "tips": [
+    "Faça ela se transformar na hora errada e se afaste.",
+    "Na forma humana ela é bem mais fraca."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Weapon Shielding",
+       "note": "Proteção balística é razoável."
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Muito forte."
+      },
+      {
+       "name": "Metal Skin",
+       "note": "Bloqueia o dano de bala."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Segura a Silver."
+      },
+      {
+       "name": "Slowing Hex",
+       "note": "Muito controle ajuda."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Sinclair",
+   "seconds": 2095,
+   "summary": "Teleporta, transforma em coelho e copia ultimates.",
+   "tips": [
+    "Pressione para ele jogar na defensiva e acabar copiando ultimates fracas."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Atrapalha o teleporte da 2."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Contra o coelho."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Solomon",
+   "seconds": 2136,
+   "summary": "Habilidades no chão, difíceis de impedir.",
+   "tips": [
+    "Foque o Solomon, não o aliado ao lado dele.",
+    "Evite lugares fechados."
+   ],
+   "groups": [
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Ajuda, mas não é essencial."
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Para sair da 3 ou da ultimate."
+      },
+      {
+       "name": "Dispel Magic",
+       "note": "Especialmente contra a 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Venator",
+   "seconds": 2212,
+   "summary": "O herói mais focado em balas.",
+   "tips": [
+    "Evite ficar encostado numa parede contra ele (risco de stun)."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Impede os tiros."
+      },
+      {
+       "name": "Metal Skin",
+       "note": "Imunidade às balas."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Reduz a taxa de disparo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Victor",
+   "seconds": 2240,
+   "summary": "Máquina de cura que cresce com o tempo.",
+   "tips": [
+    "Impeça que ele cresça: foque cedo.",
+    "Um luta de perto enquanto outro atira de fora da aura.",
+    "Nunca entre em sala fechada com ele.",
+    "O vídeo mostra um combo de 3 itens para carries sem dizer os nomes; veja o trecho."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "O vídeo diz apenas \"anticura\"; este é o mais barato.",
+       "inferred": true
+      },
+      {
+       "name": "Toxic Bullets",
+       "note": "Anticura para quem atira.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Silencer",
+       "note": "Impede a 1 e a 2, que curam muito."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "The Doorman",
+   "seconds": 2344,
+   "summary": "Controla com portais e ultimate de sequestro.",
+   "tips": [
+    "Se ele gastou o portal, jogue agressivo.",
+    "Se um aliado levar a ultimate, vá para cima do Doorman em vez de ficar esperando."
+   ],
+   "groups": [
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Counterspell",
+       "note": "Evita o dano da porta durante a ultimate."
+      },
+      {
+       "name": "Dispel Magic",
+       "note": "Interrompe o empurrão."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Indomitable",
+       "note": "Contra a ultimate e a 3."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Vindicta",
+   "seconds": 2415,
+   "summary": "Voa e atira de longe.",
+   "tips": [
+    "O principal é tirar ela do céu.",
+    "Lute em locais fechados."
+   ],
+   "groups": [
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Derruba do voo."
+      },
+      {
+       "name": "Phantom Strike",
+       "note": "Difícil de reagir a tempo."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Suppressor",
+       "note": "Muito bom na rota."
+      },
+      {
+       "name": "Rusted Barrel",
+       "note": "Muito bom na rota.",
+       "inferred": true
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Mais tarde, impede ela de atirar.",
+       "inferred": true
+      },
+      {
+       "name": "Plated Armor",
+       "note": "Aguenta as balas."
+      },
+      {
+       "name": "Metal Skin",
+       "note": "Imunidade às balas."
+      },
+      {
+       "name": "Return Fire",
+       "note": "Útil no meio do jogo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Violet",
+   "seconds": 2472,
+   "summary": "Dano espiritual e controle.",
+   "tips": [
+    "Nunca lute dentro da área da ultimate; saia rápido.",
+    "Interrompa o escape dela.",
+    "O vídeo também mostra um item apelidado de \"elefantinho\", que não foi identificado."
+   ],
+   "groups": [
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Reactive Barrier",
+       "note": "Muito forte contra o controle."
+      }
+     ]
+    },
+    {
+     "category": "survive",
+     "items": [
+      {
+       "name": "Debuff Reducer",
+       "note": "Reduz os malefícios da ultimate, da 1 e da 3."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Interrompe o escape."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Viscous",
+   "seconds": 2514,
+   "summary": "Gosma que quica e protege com o cubo.",
+   "tips": [
+    "Evite lugares fechados."
+   ],
+   "groups": [
+    {
+     "category": "melee",
+     "items": [
+      {
+       "name": "Rebuttal",
+       "note": "Funciona na 3 (Soco Pegajoso)."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    },
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "Bom, mas não essencial."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Knockdown",
+       "note": "Ajuda."
+      },
+      {
+       "name": "Silence Wave",
+       "note": "Silencia."
+      },
+      {
+       "name": "Cursed Relic",
+       "note": "Tira o aliado dele de dentro do cubo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Vyper",
+   "seconds": 2582,
+   "summary": "Dano de bala e espiritual ao mesmo tempo.",
+   "tips": [
+    "Não deixe ela livre pelo mapa: foque e interrompa."
+   ],
+   "groups": [
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Remove a 2 (veneno)."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Muito bom."
+      },
+      {
+       "name": "Plated Armor",
+       "note": "Combo subestimado com Juggernaut."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Combo subestimado com a armadura."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Corta o deslize."
+      },
+      {
+       "name": "Knockdown",
+       "note": "Interrompe."
+      },
+      {
+       "name": "Vortex Web",
+       "note": "Muito forte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Warden",
+   "seconds": 2654,
+   "summary": "Muito tanque e com cura na ultimate.",
+   "tips": [
+    "Anticura e redução de dano são os pontos principais."
+   ],
+   "groups": [
+    {
+     "category": "antiheal",
+     "items": [
+      {
+       "name": "Healbane",
+       "note": "O vídeo diz apenas \"anticura\"; este é o mais barato.",
+       "inferred": true
+      }
+     ]
+    },
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Contra a 3."
+      },
+      {
+       "name": "Counterspell",
+       "note": "Contra a 3."
+      }
+     ]
+    },
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Metal Skin",
+       "note": "Anula as balas."
+      },
+      {
+       "name": "Disarming Hex",
+       "note": "Desarma."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Wraith",
+   "seconds": 2680,
+   "summary": "Hiper carry de bala e dano espiritual.",
+   "tips": [
+    "Jogue junto para interromper."
+   ],
+   "groups": [
+    {
+     "category": "gun",
+     "items": [
+      {
+       "name": "Disarming Hex",
+       "note": "Desarma."
+      },
+      {
+       "name": "Metal Skin",
+       "note": "Anula as balas."
+      },
+      {
+       "name": "Juggernaut",
+       "note": "Reduz a taxa de disparo."
+      },
+      {
+       "name": "Plated Armor",
+       "note": "Dificulta os tiros."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Slowing Hex",
+       "note": "Impede a 2 (teleporte)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hero": "Yamato",
+   "seconds": 2720,
+   "summary": "Dano espiritual; joga em torno da ultimate.",
+   "tips": [
+    "Evite o 1 contra 1.",
+    "Silencie quando ela estiver com pouca vida para impedir a ultimate."
+   ],
+   "groups": [
+    {
+     "category": "cleanse",
+     "items": [
+      {
+       "name": "Dispel Magic",
+       "note": "Impede que a corda leve ela até você."
+      }
+     ]
+    },
+    {
+     "category": "control",
+     "items": [
+      {
+       "name": "Silence Wave",
+       "note": "Impede a ultimate."
+      },
+      {
+       "name": "Silencer",
+       "note": "Impede a ultimate."
+      }
+     ]
+    },
+    {
+     "category": "spirit",
+     "items": [
+      {
+       "name": "Spirit Resilience",
+       "note": "Defesa espiritual bruta."
+      },
+      {
+       "name": "Spirit Shielding",
+       "note": "Escudo contra dano espiritual."
+      },
+      {
+       "name": "Spellbreaker",
+       "note": "Muito forte contra dano espiritual em rajada, principalmente no fim de jogo."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
