@@ -64,3 +64,9 @@ Itens marcados com **?** foram deduzidos: o vídeo mostra na tela ou fala de for
 - **Comparar line** (2 x 2) e **Comparar time** (6 x 6) cruzam os counters do vídeo com a taxa de vitória por confronto dos últimos 30 dias, de deadlock-api.com (`scripts/fetch-matchups.mjs`).
 - A taxa é do resultado da partida, não de quem ganhou a line, e não considera combinações entre aliados.
 - `npm run data` atualiza também esses números.
+\n## Montar build
+
+- Uma área única de itens. O **+** abre a loja com todos os itens compráveis (níveis I a IV), em colunas por categoria.
+- Dá para clicar ou arrastar da loja, reordenar arrastando ou usar ‹ › (no celular não há arrastar).
+- A melhoria desconta o componente já comprado. A build fica salva só neste navegador.
+- O montador não limita a quantidade de itens como o jogo, e não tem os filtros do topo da loja do jogo.

@@ -1,60 +1,15 @@
-import { useId, useLayoutEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { items, type CounterItem } from '../data';
-import { useTooltipOpen } from '../hooks/useTooltipOpen';
 import { phaseOf } from '../data/phase';
+import { useItemTooltip } from '../hooks/useItemTooltip';
 import { ItemTooltip } from './ItemTooltip';
 import { PhaseBadge } from './PhaseBadge';
 
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V'];
-const GAP = 10;
 
 export function ItemCard({ entry }: { entry: CounterItem }) {
   const item = items[entry.name];
-  const buttonRef = useRef<HTMLButtonElement>(null);
-  const tooltipRef = useRef<HTMLDivElement>(null);
-  const tooltipId = useId();
-  const [open, show, hide] = useTooltipOpen(tooltipId);
-
-  // Posiciona a legenda ao lado do item sem sair da tela.
-  useLayoutEffect(() => {
-    const button = buttonRef.current;
-    const tooltip = tooltipRef.current;
-    if (!open || !button || !tooltip) return;
-
-    const place = () => {
-      const anchor = button.getBoundingClientRect();
-      const { offsetWidth: width, offsetHeight: height } = tooltip;
-      const vw = document.documentElement.clientWidth;
-      const vh = document.documentElement.clientHeight;
-      const clamp = (value: number, max: number) => Math.max(GAP, Math.min(value, max - GAP));
-
-      let left = anchor.right + GAP;
-      if (left + width > vw - GAP) left = anchor.left - width - GAP;
-      let top = anchor.top;
-      if (left < GAP) {
-        // Tela estreita: abre abaixo ou acima do item.
-        left = clamp(anchor.left, vw - width);
-        top = anchor.bottom + GAP;
-        if (top + height > vh - GAP) top = anchor.top - height - GAP;
-      }
-      tooltip.style.left = `${left}px`;
-      tooltip.style.top = `${clamp(top, vh - height)}px`;
-      tooltip.style.visibility = 'visible';
-    };
-    place();
-
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && hide();
-    window.addEventListener('keydown', onKey);
-    // Reposiciona em vez de fechar: focar pelo teclado também rola a página.
-    window.addEventListener('scroll', place, { passive: true });
-    window.addEventListener('resize', place);
-    return () => {
-      window.removeEventListener('keydown', onKey);
-      window.removeEventListener('scroll', place);
-      window.removeEventListener('resize', place);
-    };
-  }, [open, hide]);
+  const { open, show, hide, buttonRef, tooltipRef, tooltipId, container } = useItemTooltip();
 
   return (
     <div className="w-32 text-center">
@@ -87,8 +42,7 @@ export function ItemCard({ entry }: { entry: CounterItem }) {
         <PhaseBadge phase={phaseOf(item.tier)} />
       </div>
       <p className="mt-1.5 text-xs leading-snug text-muted">{entry.note}</p>
-      {open &&
-        createPortal(<ItemTooltip ref={tooltipRef} id={tooltipId} item={item} />, document.body)}
+      {open && createPortal(<ItemTooltip ref={tooltipRef} id={tooltipId} item={item} />, container())}
     </div>
   );
 }

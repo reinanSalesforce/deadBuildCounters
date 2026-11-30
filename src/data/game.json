@@ -47,6 +47,197 @@
   "Yamato": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp"
  },
  "items": {
+  "Active Reload": {
+   "name": "Active Reload",
+   "namePt": "Recarregamento Ativo",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Enquanto estiver recarregando a arma, pressione Recarregar quando o indicador estiver na seção realçada para {{h:concluir o recarregamento imediatamente}} e aumentar temporariamente a sua {{h:taxa de disparo}}, {{h:roubo de vida balístico}} e {{h:velocidade de movimento}}.",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+25%",
+       "conditional": true
+      },
+      {
+       "key": "BulletLifestealPercent",
+       "label": "Roubo balístico",
+       "value": "+16%",
+       "conditional": true
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+0.75m",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 12
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Alchemical Fire": {
+   "name": "Alchemical Fire",
+   "namePt": "Fogo Alquímico",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_fire.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "SpiritPower",
+       "label": "Poder espiritual",
+       "value": "+10",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Lança um frasco que explode no contato, criando uma área que causa dano espiritual {{h:crescente por segundo}} e reduz a {{h:resistência balística}} dos inimigos.\nEficácia 50% menor contra unidades não heroicas.",
+     "main": [
+      {
+       "key": "DPS",
+       "label": "Dano por segundo",
+       "value": "45",
+       "conditional": false
+      },
+      {
+       "key": "BulletArmorReduction",
+       "label": "Resist. balística",
+       "value": "-7%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "DPSMax",
+       "label": "Dano máximo/segundo",
+       "value": "95",
+       "conditional": false
+      },
+      {
+       "key": "Radius",
+       "label": "Raio",
+       "value": "10m",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 30
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Arcane Surge": {
+   "name": "Arcane Surge",
+   "namePt": "Surto Arcano",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "Stamina",
+       "label": "Vigor",
+       "value": "+1",
+       "conditional": false
+      },
+      {
+       "key": "StaminaCooldownReduction",
+       "label": "Recuperação de vigor",
+       "value": "+12%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Após um {{h:pulo avançado}}, a {{h:sua próxima habilidade}} em até 7s terá {{h:alcance}}, {{h:duração}} e {{h:poder espiritual}} adicionais.",
+     "main": [
+      {
+       "key": "TechRangeMultiplierBuff",
+       "label": "Alcance das habilidades",
+       "value": "+12%",
+       "conditional": true
+      },
+      {
+       "key": "BonusAbilityDurationPercent",
+       "label": "Duração das habilidades",
+       "value": "+15%",
+       "conditional": true
+      },
+      {
+       "key": "SpiritPower",
+       "label": "Poder espiritual",
+       "value": "+20",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Janela de uso",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extra Stamina"
+   ],
+   "upgradesTo": []
+  },
   "Arctic Blast": {
    "name": "Arctic Blast",
    "namePt": "Explosão Ártica",
@@ -97,6 +288,220 @@
      "cooldown": 24
     }
    ],
+   "components": [
+    "Cold Front"
+   ],
+   "upgradesTo": []
+  },
+  "Armor Piercer": {
+   "name": "Armor Piercer",
+   "namePt": "Perfurarmadura",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/armor_piercing_rounds.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusBulletSpeedPercent",
+       "label": "Veloc. das balas",
+       "value": "+60%",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "As suas balas têm chance de se tornarem inevitáveis, {{h:atravessando}} inimigos e {{h:ignorando a resistência balística deles}}.",
+     "main": [
+      {
+       "key": "ProcChance",
+       "label": "Chance de ocorrer",
+       "value": "60%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "High-Velocity Rounds"
+   ],
+   "upgradesTo": []
+  },
+  "Ballistic Enchantment": {
+   "name": "Ballistic Enchantment",
+   "namePt": "Encantamento Balístico",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Infunde uma habilidade, aumentando o {{h:alcance}} dela. Causar dano com a habilidade infundida concede maior {{h:dano bélico}} por {{h:herói diferente atingido}}. Efeito reduzido contra não heróis.",
+     "main": [
+      {
+       "key": "WeaponPowerPerStack",
+       "label": "Dano bélico por acúmulo",
+       "value": "+20%",
+       "conditional": true
+      },
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+22%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "20s",
+       "conditional": false
+      },
+      {
+       "key": "WeaponPowerPerStackNonHero",
+       "label": "Dano bélico contra não heróis",
+       "value": "+5%",
+       "conditional": false
+      },
+      {
+       "key": "NonHeroStackLimit",
+       "label": "Limite de acúmulo em não heróis",
+       "value": "8",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Mystic Expansion"
+   ],
+   "upgradesTo": []
+  },
+  "Battle Vest": {
+   "name": "Battle Vest",
+   "namePt": "Colete de Batalha",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+18%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+3",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Enquanto estiver {{h:com mais de 65% de vida}}, concede {{h: dano bélico}} e {{h: taxa de disparo}} adicionais.",
+     "main": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+22%",
+       "conditional": true
+      },
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+7%",
+       "conditional": true
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Berserker": {
+   "name": "Berserker",
+   "namePt": "Fúria",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "Aumenta o seu {{h:dano bélico}} conforme sofrer dano.",
+     "main": [
+      {
+       "key": "WeaponPowerPerStack",
+       "label": "Dano bélico por acúmulo",
+       "value": "+7%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "DamageToStack",
+       "label": "Dano sofrido/acúmulo",
+       "value": "120",
+       "conditional": false
+      },
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "10",
+       "conditional": false
+      },
+      {
+       "key": "DamageDuration",
+       "label": "Duração",
+       "value": "10s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Blood Tribute": {
@@ -167,7 +572,107 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Boundless Spirit": {
+   "name": "Boundless Spirit",
+   "namePt": "Espírito Livre",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "TechPowerPercent",
+       "label": "Poder espiritual",
+       "value": "+15%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+30",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+75",
+       "conditional": false
+      },
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+4",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Improved Spirit"
+   ],
+   "upgradesTo": []
+  },
+  "Bullet Lifesteal": {
+   "name": "Bullet Lifesteal",
+   "namePt": "Balas Vampíricas",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BulletLifestealPercent",
+       "label": "Roubo balístico",
+       "value": "+15%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+90",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Leech",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp"
+    },
+    {
+     "name": "Fury Trance",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fury_trance.webp"
+    },
+    {
+     "name": "Vampiric Burst",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp"
+    }
+   ]
   },
   "Bullet Resilience": {
    "name": "Bullet Resilience",
@@ -213,6 +718,7 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Bullet Resist Shredder": {
@@ -264,6 +770,67 @@
      ],
      "cooldown": null
     }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Burst Fire": {
+   "name": "Burst Fire",
+   "namePt": "Rajada de Balas",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "SlideScale",
+       "label": "Distância ao deslizar",
+       "value": "+50%",
+       "conditional": false
+      },
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "text": "Aumenta brevemente a {{h:taxa de disparo}} e a {{h:velocidade de movimento}} quando uma das suas balas atingir um herói.",
+     "main": [
+      {
+       "key": "ActivatedFireRate",
+       "label": "Taxa de disparo",
+       "value": "+32%",
+       "conditional": true
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+1.25m",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "4.5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 9
+    }
+   ],
+   "components": [
+    "Rapid Rounds"
    ],
    "upgradesTo": []
   },
@@ -356,6 +923,9 @@
      "cooldown": 40
     }
    ],
+   "components": [
+    "Tesla Bullets"
+   ],
    "upgradesTo": []
   },
   "Cheat Death": {
@@ -414,7 +984,241 @@
      "cooldown": 105
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Close Quarters": {
+   "name": "Close Quarters",
+   "namePt": "Cara a Cara",
+   "slot": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "MeleeResistPercent",
+       "label": "Resist. a golpes",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta o {{h:dano bélico}} contra alvos {{h:próximos}}.",
+     "main": [
+      {
+       "key": "CloseRangeBonusWeaponPower",
+       "label": "Dano bélico",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "CloseRangeBonusDamageRange",
+       "label": "Distância máxima",
+       "value": "15m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Point Blank",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp"
+    }
+   ]
+  },
+  "Cold Front": {
+   "name": "Cold Front",
+   "namePt": "Frente Fria",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+6%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Lança uma explosão de gelo que causa dano espiritual e {{h:desacelera}} os alvos atingidos.",
+     "main": [
+      {
+       "key": "Damage",
+       "label": "Dano",
+       "value": "95",
+       "conditional": false
+      },
+      {
+       "key": "MovementSpeedSlow",
+       "label": "Velocidade de movimento",
+       "value": "-48%",
+       "conditional": true
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "4s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "EndRadius",
+       "label": "Raio final",
+       "value": "10m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 25
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Arctic Blast",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arctic_blast.webp"
+    }
+   ]
+  },
+  "Colossus": {
+   "name": "Colossus",
+   "namePt": "Colosso",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/colossus.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusBaseHealth",
+       "label": "Vida base",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+15%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "{{h:Aumenta de tamanho}}, ganhando resistência balística, resistência espiritual e dano de golpe.\nInimigos próximos sofrem desaceleração e redução da {{h:velocidade de avanço}}.",
+     "main": [
+      {
+       "key": "BuffBulletResist",
+       "label": "Resist. balística",
+       "value": "35%",
+       "conditional": true
+      },
+      {
+       "key": "BuffTechResist",
+       "label": "Resist. espiritual",
+       "value": "35%",
+       "conditional": true
+      },
+      {
+       "key": "BonusMeleeDamagePercent",
+       "label": "Dano de golpes",
+       "value": "+30%",
+       "conditional": false
+      },
+      {
+       "key": "SlowPercent",
+       "label": "Vel. de mov.",
+       "value": "-24%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "Radius",
+       "label": "Raio",
+       "value": "14m",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "7s",
+       "conditional": false
+      },
+      {
+       "key": "ModelScaleGrowthTooltip",
+       "label": "Aumento do modelo",
+       "value": "20%",
+       "conditional": false
+      }
+     ],
+     "cooldown": 37
+    }
+   ],
+   "components": [
+    "Extra Health"
+   ],
+   "upgradesTo": []
+  },
+  "Compress Cooldown": {
+   "name": "Compress Cooldown",
+   "namePt": "Compressão de Recarga",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Infunde uma habilidade para reduzir o seu {{h:tempo de recarga}}.",
+     "main": [
+      {
+       "key": "CooldownReduction",
+       "label": "Redução da recarga",
+       "value": "+18%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Superior Cooldown",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp"
+    }
+   ]
   },
   "Counterspell": {
    "name": "Counterspell",
@@ -484,6 +1288,7 @@
      "cooldown": 23
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Crippling Headshot": {
@@ -542,6 +1347,176 @@
      "cooldown": null
     }
    ],
+   "components": [
+    "Weakening Headshot"
+   ],
+   "upgradesTo": []
+  },
+  "Crushing Fists": {
+   "name": "Crushing Fists",
+   "namePt": "Punhos Esmagadores",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "MeleeDistanceScale",
+       "label": "Distância do golpe pesado",
+       "value": "+60%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusMeleeDamagePercent",
+       "label": "Dano de golpes",
+       "value": "+22%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+12%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O seu próximo {{h:golpe pesado}} contra um inimigo {{h:causa dano adicional}}.",
+     "main": [
+      {
+       "key": "BonusHeavyMeleeDamage",
+       "label": "Dano pesado adicional",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": 5
+    },
+    {
+     "type": "passive",
+     "text": "O seu {{h:dano de golpe}} {{h:restaurará munição}} e aplicará um {{h:malefício acumulável de resistência balística}} nos inimigos.\nGolpes pesados aplicam dois acúmulos.\nCaso o alvo atinja o máximo de acúmulos, ele será {{h:atordoado}}.",
+     "main": [
+      {
+       "key": "LightMeleeAmmo",
+       "label": "Munição",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResistReduction",
+       "label": "Resist. balística",
+       "value": "-5%",
+       "conditional": true
+      },
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "6",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "StunDuration",
+       "label": "Duração",
+       "value": "0.75s",
+       "conditional": false
+      },
+      {
+       "key": "DebuffDuration",
+       "label": "Duração",
+       "value": "8s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 5
+    }
+   ],
+   "components": [
+    "Melee Charge"
+   ],
+   "upgradesTo": []
+  },
+  "Cultist Sacrifice": {
+   "name": "Cultist Sacrifice",
+   "namePt": "Ritual de Sacrifício",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+2",
+       "conditional": false
+      },
+      {
+       "key": "NonPlayerBonusWeaponPower",
+       "label": "Dano bélico contra não heróis",
+       "value": "+30%",
+       "conditional": false
+      },
+      {
+       "key": "NonPlayerBulletResist",
+       "label": "Resist. balística contra não heróis",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Alveje uma unidade não heroica inimiga para consumi-la, ganhando {{h:mais 170% de almas}} e um poderoso efeito duradouro.",
+     "main": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+10%",
+       "conditional": true
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+50",
+       "conditional": true
+      },
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+12%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "160s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 270
+    }
+   ],
+   "components": [
+    "Monster Rounds"
+   ],
    "upgradesTo": []
   },
   "Cursed Relic": {
@@ -579,6 +1554,7 @@
      "cooldown": 55
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Debuff Reducer": {
@@ -618,6 +1594,7 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": [
     {
      "name": "Unstoppable",
@@ -691,6 +1668,7 @@
      "cooldown": 30
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Disarming Hex": {
@@ -749,6 +1727,9 @@
      "cooldown": 16
     }
    ],
+   "components": [
+    "Rusted Barrel"
+   ],
    "upgradesTo": []
   },
   "Dispel Magic": {
@@ -801,6 +1782,7 @@
      "cooldown": 52
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Divine Barrier": {
@@ -865,6 +1847,145 @@
      "cooldown": 55
     }
    ],
+   "components": [
+    "Guardian Ward"
+   ],
+   "upgradesTo": []
+  },
+  "Diviner's Kevlar": {
+   "name": "Diviner's Kevlar",
+   "namePt": "Colete do Vidente",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/diviners_kevlar.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusAbilityDurationPercent",
+       "label": "Duração das habilidades",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "UltimateCooldownReduction",
+       "label": "Redução de recarga da Suprema",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Após usar uma {{h:habilidade Suprema}}, concede uma {{h:barreira}} e {{h:poder espiritual}} temporário.",
+     "main": [
+      {
+       "key": "CombatBarrier",
+       "label": "Barreira",
+       "value": "1000",
+       "conditional": true
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+40",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "BuffDuration",
+       "label": "Duração do efeito",
+       "value": "20s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 40
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Duration Extender": {
+   "name": "Duration Extender",
+   "namePt": "Extensor Temporal",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Infunde uma habilidade para aumentar a sua {{h:duração}}.",
+     "main": [
+      {
+       "key": "BonusAbilityDurationPercent",
+       "label": "Duração das habilidades",
+       "value": "+22%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Superior Duration",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp"
+    }
+   ]
+  },
+  "Echo Shard": {
+   "name": "Echo Shard",
+   "namePt": "Fragmento Ecoante",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/echo_shard.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+5%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+5%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "{{h:Recarrega}} a habilidade básica infundida.\nO {{h:tempo de recarga da habilidade infundida}} é adicionado ao tempo de recarga deste item.",
+     "main": [],
+     "rest": [
+      {
+       "key": "ImbuedCooldownMultiplier",
+       "label": "Recarga da habilidade infundida",
+       "value": "100%",
+       "conditional": false
+      }
+     ],
+     "cooldown": 30
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Enchanter's Emblem": {
@@ -917,6 +2038,196 @@
      "cooldown": null
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Enduring Speed": {
+   "name": "Enduring Speed",
+   "namePt": "Velocidade Resiliente",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+2.0m",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+2",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Reduz o efeito de {{h:desacelerações de movimento}} causadas pelos inimigos.",
+     "main": [
+      {
+       "key": "SlowResistancePercent",
+       "label": "Resist. a desacelerações",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Sprint Boots"
+   ],
+   "upgradesTo": [
+    {
+     "name": "Juggernaut",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/juggernaut.webp"
+    }
+   ]
+  },
+  "Escalating Exposure": {
+   "name": "Escalating Exposure",
+   "namePt": "Exposição Crescente",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechArmorDamageReduction",
+       "label": "Resistência espiritual por dano espiritual",
+       "value": "-8%",
+       "conditional": true
+      },
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+17%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Causar dano espiritual aplica uma {{h:amplificação espiritual}} acumulável que aumenta o seu dano espiritual contra o alvo.",
+     "main": [
+      {
+       "key": "MagicIncreasePerStack",
+       "label": "Amp. espiritual por acúmulo",
+       "value": "+4.5%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "12",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "12s",
+       "conditional": false
+      },
+      {
+       "key": "ProcCooldown",
+       "label": "Frequência máxima por alvo",
+       "value": "0.7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Mystic Vulnerability"
+   ],
+   "upgradesTo": []
+  },
+  "Escalating Resilience": {
+   "name": "Escalating Resilience",
+   "namePt": "Resiliência Crescente",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/escalating_resilience.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+35%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+75",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+18%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Concede {{h:resistência balística}} quando uma das suas balas atingir um herói. {{h:Cada disparo pode conceder apenas um único acúmulo.}}",
+     "main": [
+      {
+       "key": "MaxArmorStacks",
+       "label": "Resistência balística máxima",
+       "value": "30%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BulletResistPerStack",
+       "label": "Resistência balística por acúmulo",
+       "value": "2%",
+       "conditional": true
+      },
+      {
+       "key": "BulletResistDuration",
+       "label": "Duração do acúmulo",
+       "value": "24s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extended Magazine"
+   ],
    "upgradesTo": []
   },
   "Ethereal Shift": {
@@ -967,7 +2278,259 @@
      "cooldown": 37
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Express Shot": {
+   "name": "Express Shot",
+   "namePt": "Tiro Expresso",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusBulletSpeedPercent",
+       "label": "Veloc. das balas",
+       "value": "+60%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O seu próximo ataque {{h:disparará duas vezes}} rapidamente, com {{h:dano e velocidade adicionais}}. Esse ataque consome munição adicional.",
+     "main": [
+      {
+       "key": "ProcBaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+125%",
+       "conditional": true
+      },
+      {
+       "key": "ProcBaseAttackDamagePercentAltFire",
+       "label": "Dano bélico com disparo secundário",
+       "value": "+38%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "ProcBulletVelocity",
+       "label": "Veloc. das balas",
+       "value": "+100%",
+       "conditional": true
+      },
+      {
+       "key": "ProcAmmoConsumed",
+       "label": "Consumo adic. de munição",
+       "value": "2",
+       "conditional": false
+      }
+     ],
+     "cooldown": 8
+    }
+   ],
+   "components": [
+    "High-Velocity Rounds"
+   ],
+   "upgradesTo": []
+  },
+  "Extended Magazine": {
+   "name": "Extended Magazine",
+   "namePt": "Cartucho Ampliado",
+   "slot": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Escalating Resilience",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/escalating_resilience.webp"
+    },
+    {
+     "name": "Titanic Magazine",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp"
+    }
+   ]
+  },
+  "Extra Charge": {
+   "name": "Extra Charge",
+   "namePt": "Carga Adicional",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusAbilityCharges",
+       "label": "Carga(s) para as habilidades",
+       "value": "+1",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusSpiritForChargedAbilities",
+       "label": "Poder espiritual para habilidades com cargas",
+       "value": "+7",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Rapid Recharge",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp"
+    }
+   ]
+  },
+  "Extra Health": {
+   "name": "Extra Health",
+   "namePt": "Vida Adicional",
+   "slot": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+210",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Fortitude",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp"
+    },
+    {
+     "name": "Colossus",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/colossus.webp"
+    }
+   ]
+  },
+  "Extra Regen": {
+   "name": "Extra Regen",
+   "namePt": "Regeneração Adicional",
+   "slot": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusHealthRegen",
+       "label": "Regeneração de vida",
+       "value": "+2.5",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+1.5",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Extra Spirit": {
+   "name": "Extra Spirit",
+   "namePt": "Espírito Adicional",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+10",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Improved Spirit",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp"
+    },
+    {
+     "name": "Surge of Power",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp"
+    }
+   ]
   },
   "Extra Stamina": {
    "name": "Extra Stamina",
@@ -999,6 +2562,7 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": [
     {
      "name": "Stamina Mastery",
@@ -1013,6 +2577,78 @@
      "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp"
     }
    ]
+  },
+  "Fleetfoot": {
+   "name": "Fleetfoot",
+   "namePt": "Pés Ligeiros",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/fleetfoot.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+6%",
+       "conditional": false
+      },
+      {
+       "key": "SlideScale",
+       "label": "Distância ao deslizar",
+       "value": "+35%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+6%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Remove a {{h:penalidade de movimento}} ao atirar.",
+     "main": [],
+     "rest": [],
+     "cooldown": 16
+    },
+    {
+     "type": "active",
+     "text": "Aumenta a {{h:velocidade de movimento}} e a {{h:resistência a desacelerações}}.",
+     "main": [
+      {
+       "key": "ActiveBonusMoveSpeed",
+       "label": "Velocidade de movimento",
+       "value": "+3.0m",
+       "conditional": true
+      },
+      {
+       "key": "SlowResistancePercent",
+       "label": "Resist. a desacelerações",
+       "value": "+40%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 16
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
   },
   "Focus Lens": {
    "name": "Focus Lens",
@@ -1076,7 +2712,606 @@
      "cooldown": 40
     }
    ],
+   "components": [
+    "Spirit Sap"
+   ],
    "upgradesTo": []
+  },
+  "Fortitude": {
+   "name": "Fortitude",
+   "namePt": "Resiliência",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+375",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Após um período sem sofrer dano, concede regeneração de vida adicional.",
+     "main": [
+      {
+       "key": "RestoreDelay",
+       "label": "Atraso de recuperação",
+       "value": "+10s",
+       "conditional": false
+      },
+      {
+       "key": "HealLifePercentOutOfCombat",
+       "label": "Vida máxima regenerada",
+       "value": "+2.25%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta a {{h:velocidade de movimento}} quando estiver com mais de {{h:75% de vida}}.",
+     "main": [
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+1.5m",
+       "conditional": true
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extra Health"
+   ],
+   "upgradesTo": []
+  },
+  "Frenzy": {
+   "name": "Frenzy",
+   "namePt": "Frenesi",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/frenzy.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+160",
+       "conditional": false
+      },
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BulletLifestealPercent",
+       "label": "Roubo balístico",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Enquanto estiver com {{h:menos de 50% de vida}}, aumenta os seus atributos brevemente e reduz a intensidade de malefícios existentes aplicados a você.",
+     "main": [
+      {
+       "key": "FervorMovespeed",
+       "label": "Velocidade de movimento",
+       "value": "4m",
+       "conditional": true
+      },
+      {
+       "key": "FervorFireRate",
+       "label": "Taxa de disparo",
+       "value": "40%",
+       "conditional": true
+      },
+      {
+       "key": "FervorStatusResistancePercent",
+       "label": "Resist. a malefícios",
+       "value": "+40%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "10s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 16
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Fury Trance": {
+   "name": "Fury Trance",
+   "namePt": "Transe de Fúria",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fury_trance.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BulletLifestealPercent",
+       "label": "Roubo balístico",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+100",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Concede {{h:taxa de disparo}}, {{h:resistência espiritual}} e {{h:velocidade de movimento}}, além de remover a penalidade de {{h:velocidade de movimento}} ao disparar, mas {{h:silencia}} você e {{h:desativa o uso e regeneração de vigor}}.",
+     "main": [
+      {
+       "key": "ActiveBonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "32%",
+       "conditional": false
+      },
+      {
+       "key": "ActiveBonusMoveSpeed",
+       "label": "Velocidade de movimento",
+       "value": "+1.5m",
+       "conditional": true
+      },
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+40%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "6.5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 18
+    }
+   ],
+   "components": [
+    "Bullet Lifesteal"
+   ],
+   "upgradesTo": []
+  },
+  "Glass Cannon": {
+   "name": "Glass Cannon",
+   "namePt": "Canhão de Vidro",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/glass_cannon.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+85%",
+       "conditional": false
+      },
+      {
+       "key": "MaxHealthLossPercent",
+       "label": "Vida máxima",
+       "value": "-13%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Cada herói morto concede {{h:taxa de disparo permanentemente}} (até um máximo de 8). Morrer resulta na perda de 1 acúmulo.",
+     "main": [
+      {
+       "key": "FireRatePerKill",
+       "label": "Taxa de disp. por vítima",
+       "value": "+7%",
+       "conditional": true
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Golden Goose Egg": {
+   "name": "Golden Goose Egg",
+   "namePt": "Ovo Dourado",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/goose_egg.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "OutgoingDamagePenaltyPercent",
+       "label": "Penalidade de dano",
+       "value": "-12%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+1m",
+       "conditional": false
+      },
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+1",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Choca o ovo, ganhando {{h:almas}} e {{h:benefícios permanentes}}.\nO valor do ovo aumenta quanto mais você o mantiver.\nGanhe um benefício permanente por cada 80 almas acumuladas no momento da chocagem.",
+     "main": [
+      {
+       "key": "BonusGoldPerMinute",
+       "label": "almas por minuto",
+       "value": "80",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Greater Expansion": {
+   "name": "Greater Expansion",
+   "namePt": "Grande Expansão",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta o {{h:alcance}} e o {{h:raio de efeito}} das suas habilidades e itens.",
+     "main": [
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Mystic Expansion"
+   ],
+   "upgradesTo": []
+  },
+  "Grit": {
+   "name": "Grit",
+   "namePt": "Arrojo",
+   "slot": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+1.0",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Ganha uma {{h:barreira}} de curta duração.",
+     "main": [
+      {
+       "key": "CombatBarrier",
+       "label": "Barreira",
+       "value": "200",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "BarrierDuration",
+       "label": "Duração da barreira",
+       "value": "4s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 60
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Weapon Shielding",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/weapon_shielding.webp"
+    },
+    {
+     "name": "Spirit Shielding",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_shielding.webp"
+    },
+    {
+     "name": "Guardian Ward",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/guardian_ward.webp"
+    },
+    {
+     "name": "Reactive Barrier",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/reactive_barrier.webp"
+    }
+   ]
+  },
+  "Guardian Ward": {
+   "name": "Guardian Ward",
+   "namePt": "Sentinela Guardiã",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/guardian_ward.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+1.5",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Concede uma {{h:barreira}} e {{h:velocidade de movimento}} temporária ao alvo. {{d:\nPode ser usada em si mesmo.\nReduz o tempo de recarga pela metade quando usada em outra unidade.}}",
+     "main": [
+      {
+       "key": "GuardianWardCombatBarrier",
+       "label": "Barreira",
+       "value": "250",
+       "conditional": true
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+2.75m",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "BuffDuration",
+       "label": "Duração do efeito",
+       "value": "6s",
+       "conditional": false
+      },
+      {
+       "key": "AbilityCastRange",
+       "label": "Alcance de uso",
+       "value": "40m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 60
+    }
+   ],
+   "components": [
+    "Grit"
+   ],
+   "upgradesTo": [
+    {
+     "name": "Divine Barrier",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/divine_barrier.webp"
+    }
+   ]
+  },
+  "Headhunter": {
+   "name": "Headhunter",
+   "namePt": "Caça-Cabeças",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+5%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+50",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O seu próximo {{h:tiro na cabeça}} de um herói causa dano bélico adicional, cura você e concede bonus move speed brevemente.",
+     "main": [
+      {
+       "key": "HeadShotBonusDamage",
+       "label": "Dano adicional na cabeça",
+       "value": "+75",
+       "conditional": false
+      },
+      {
+       "key": "HealPercentPerHeadshot",
+       "label": "Cura por tiro na cabeça",
+       "value": "4%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+1.75m",
+       "conditional": true
+      },
+      {
+       "key": "MovementSpeedBonusDuration",
+       "label": "Duração da aceleração",
+       "value": "3s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 8
+    }
+   ],
+   "components": [
+    "Headshot Booster"
+   ],
+   "upgradesTo": []
+  },
+  "Headshot Booster": {
+   "name": "Headshot Booster",
+   "namePt": "Tiro Reforçado na Cabeça",
+   "slot": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+30",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O seu próximo {{h:tiro na cabeça}} de um herói inimigo causa dano bélico adicional.",
+     "main": [
+      {
+       "key": "HeadShotBonusDamage",
+       "label": "Dano adicional na cabeça",
+       "value": "+45",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": 9
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Headhunter",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp"
+    }
+   ]
   },
   "Healbane": {
    "name": "Healbane",
@@ -1128,7 +3363,529 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Healing Booster": {
+   "name": "Healing Booster",
+   "namePt": "Amplificador de Cura",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+2",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta a eficácia das suas {{h:curas}}.",
+     "main": [
+      {
+       "key": "HealAmpCastPercent",
+       "label": "Cura concedida",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Healing Tempo",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp"
+    }
+   ]
+  },
+  "Healing Nova": {
+   "name": "Healing Nova",
+   "namePt": "Aura de Cura",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_nova.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+5%",
+       "conditional": false
+      },
+      {
+       "key": "SpiritPower",
+       "label": "Poder espiritual",
+       "value": "+8",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "{{h:Cura}} você e os aliados próximos.",
+     "main": [
+      {
+       "key": "TotalHealthRegen",
+       "label": "Regeneração de vida total",
+       "value": "325",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "RegenDuration",
+       "label": "Regeneração",
+       "value": "2s",
+       "conditional": false
+      },
+      {
+       "key": "AuraRadius",
+       "label": "Raio",
+       "value": "18m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 60
+    }
+   ],
+   "components": [
+    "Healing Rite"
+   ],
+   "upgradesTo": []
+  },
+  "Healing Rite": {
+   "name": "Healing Rite",
+   "namePt": "Rito de Cura",
+   "slot": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_rite.webp",
+   "sections": [
+    {
+     "type": "active",
+     "text": "Concede {{h:regeneração}} e {{h:velocidade de corrida}} ao alvo. O efeito é dissipado caso sofra dano de jogadores ou objetivos inimigos. Pode ser usada em si mesmo.",
+     "main": [
+      {
+       "key": "TotalHealthRegen",
+       "label": "Regeneração de vida total",
+       "value": "300",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+2m",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "RegenDuration",
+       "label": "Regeneração",
+       "value": "20s",
+       "conditional": false
+      },
+      {
+       "key": "AbilityCastRange",
+       "label": "Alcance de uso",
+       "value": "30m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 70
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Rescue Beam",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rescue_beam.webp"
+    },
+    {
+     "name": "Healing Nova",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_nova.webp"
+    }
+   ]
+  },
+  "Healing Tempo": {
+   "name": "Healing Tempo",
+   "namePt": "Ritmo de Cura",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "HealAmpCastPercent",
+       "label": "Cura concedida",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+10%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealthRegen",
+       "label": "Regeneração de vida",
+       "value": "+6",
+       "conditional": false
+      },
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+4",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "Aplicar uma cura a você ou a um aliado concede ao alvo taxa de disparo adicional e bonus move speed.\n{{d:Não aplicável à regeneração nativa ou roubo de vida balístico e espiritual passivos.}}",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+35%",
+       "conditional": false
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+1.25m",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BuffDuration",
+       "label": "Duração do efeito",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 1
+    }
+   ],
+   "components": [
+    "Healing Booster"
+   ],
+   "upgradesTo": []
+  },
+  "Heroic Aura": {
+   "name": "Heroic Aura",
+   "namePt": "Aura Heroica",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/heroic_aura.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+1.5m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Concede {{h:resistência balística}} às unidades aliadas próximas.",
+     "main": [
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+17%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "Radius",
+       "label": "Raio",
+       "value": "35m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 22
+    },
+    {
+     "type": "active",
+     "text": "Concede {{h: velocidade de movimento}} e {{h: taxa de disparo}} a você e aliados próximos. {{h:Soldados}} são afetados em dobro.",
+     "main": [
+      {
+       "key": "ActiveBonusMoveSpeed",
+       "label": "Velocidade de movimento",
+       "value": "+2.25m",
+       "conditional": true
+      },
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+26%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "ActiveRadius",
+       "label": "Raio ativo",
+       "value": "35m",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 22
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "High-Velocity Rounds": {
+   "name": "High-Velocity Rounds",
+   "namePt": "Balas de Alta Velocidade",
+   "slot": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusBulletSpeedPercent",
+       "label": "Veloc. das balas",
+       "value": "+45%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Opening Rounds",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp"
+    },
+    {
+     "name": "Sharpshooter",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp"
+    },
+    {
+     "name": "Armor Piercer",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/armor_piercing_rounds.webp"
+    },
+    {
+     "name": "Express Shot",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp"
+    }
+   ]
+  },
+  "Hollow Point": {
+   "name": "Hollow Point",
+   "namePt": "Ponta Oca",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hollow_point.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+4.5",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+125",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Enquanto estiver {{h:com mais de 65% de vida}}, causa {{h:dano bélico}} adicional e as suas balas reduzem a {{h:resistência balística}} dos inimigos.",
+     "main": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+35%",
+       "conditional": true
+      },
+      {
+       "key": "BulletArmorReduction",
+       "label": "Resist. balística",
+       "value": "-10%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "DebuffDuration",
+       "label": "Duração",
+       "value": "8s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Hunter's Aura": {
+   "name": "Hunter's Aura",
+   "namePt": "Aura de Caça",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+100",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.75m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Reduz a {{h:resistência balística}} e a {{h:taxa de disparo}} dos inimigos próximos. Caso haja apenas um herói inimigo próximo, {{h:o efeito é dobrado}}.",
+     "main": [
+      {
+       "key": "BulletArmorReduction",
+       "label": "Resist. balística",
+       "value": "-10%",
+       "conditional": true
+      },
+      {
+       "key": "FireRateSlow",
+       "label": "Taxa de disparo",
+       "value": "-15%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "Radius",
+       "label": "Raio",
+       "value": "15m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Improved Spirit": {
+   "name": "Improved Spirit",
+   "namePt": "Espírito Aprimorado",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+18",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+1.5",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extra Spirit"
+   ],
+   "upgradesTo": [
+    {
+     "name": "Boundless Spirit",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp"
+    }
+   ]
   },
   "Indomitable": {
    "name": "Indomitable",
@@ -1185,6 +3942,82 @@
      ],
      "cooldown": 55
     }
+   ],
+   "components": [
+    "Reactive Barrier"
+   ],
+   "upgradesTo": []
+  },
+  "Infuser": {
+   "name": "Infuser",
+   "namePt": "Infusor",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "AbilityLifestealPercentHeroPassive",
+       "label": "Roubo de vida espiritual",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+10%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+100",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+8",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Concede temporariamente {{h:roubo de vida espiritual}} e {{h:poder espiritual}}.",
+     "main": [
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+75%",
+       "conditional": true
+      },
+      {
+       "key": "BonusSpirit",
+       "label": "Poder espiritual",
+       "value": "+30",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 30
+    }
+   ],
+   "components": [
+    "Spirit Lifesteal"
    ],
    "upgradesTo": []
   },
@@ -1250,6 +4083,59 @@
      "cooldown": null
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Intensifying Magazine": {
+   "name": "Intensifying Magazine",
+   "namePt": "Cartucho Intensificador",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/intensifying_magazine.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+20%",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta o {{h:dano bélico}} até parar de disparar com a arma.",
+     "main": [
+      {
+       "key": "BaseAttackDamagePercentAtMaxDuration",
+       "label": "Dano bélico máximo",
+       "value": "45%",
+       "conditional": true
+      },
+      {
+       "key": "ShootDurationForMax",
+       "label": "Tempo para dano máximo",
+       "value": "2.5s",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Juggernaut": {
@@ -1314,6 +4200,70 @@
      "cooldown": null
     }
    ],
+   "components": [
+    "Enduring Speed"
+   ],
+   "upgradesTo": []
+  },
+  "Kinetic Dash": {
+   "name": "Kinetic Dash",
+   "namePt": "Avanço Cinético",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/kinetic_dash.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "Stamina",
+       "label": "Vigor",
+       "value": "+1",
+       "conditional": false
+      },
+      {
+       "key": "StaminaCooldownReduction",
+       "label": "Recuperação de vigor",
+       "value": "+12%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Após um {{h:pulo avançado}}, aumenta a sua {{h:taxa de disparo}} e {{h:munição}} por 7s ou até recarregar, o que ocorrer primeiro.",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+25%",
+       "conditional": true
+      },
+      {
+       "key": "BonusClipSize",
+       "label": "Munição temporária",
+       "value": "+6",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extra Stamina"
+   ],
    "upgradesTo": []
   },
   "Knockdown": {
@@ -1358,6 +4308,599 @@
      ],
      "cooldown": 35
     }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Leech": {
+   "name": "Leech",
+   "namePt": "Sanguessuga",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+30%",
+       "conditional": false
+      },
+      {
+       "key": "BulletLifestealPercent",
+       "label": "Roubo balístico",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+180",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+12%",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+12",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Bullet Lifesteal",
+    "Spirit Lifesteal"
+   ],
+   "upgradesTo": []
+  },
+  "Lifestrike": {
+   "name": "Lifestrike",
+   "namePt": "Luvas Vampíricas",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusMeleeDamagePercent",
+       "label": "Dano de golpes",
+       "value": "+16%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+125",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Os seus {{h:golpes}} aplicam {{h:desaceleração de movimento}} e {{h:curam você}} proporcionalmente ao {{h:dano}} causado mais um valor fixo. {{d:\nEssa cura é 40% eficaz contra unidades não heroicas.\nTempo de recarga 1.5 vezes maior quando ativada por golpes leves.}}",
+     "main": [
+      {
+       "key": "SlowPercent",
+       "label": "Vel. de mov.",
+       "value": "-48%",
+       "conditional": true
+      },
+      {
+       "key": "LifestealHeal",
+       "label": "Cura por golpe",
+       "value": "120",
+       "conditional": false
+      },
+      {
+       "key": "LifestealHealPercent",
+       "label": "Dano de golpes convertido em cura",
+       "value": "35%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "SlowDuration",
+       "label": "Desaceleração",
+       "value": "2.5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 4
+    }
+   ],
+   "components": [
+    "Melee Lifesteal"
+   ],
+   "upgradesTo": []
+  },
+  "Lightning Scroll": {
+   "name": "Lightning Scroll",
+   "namePt": "Pergaminho Elétrico",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "MovementSpeedSlow",
+       "label": "Vel. de mov. por dano espiritual",
+       "value": "-24%",
+       "conditional": true
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+50",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.75m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O dano da sua Suprema aplica um atordoamento e causa dano espiritual adicional após um breve atraso.\n{{d:Este efeito é aplicado apenas uma vez por alvo a cada uso da Suprema.}}",
+     "main": [
+      {
+       "key": "Damage",
+       "label": "Dano",
+       "value": "150",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "DelayBeforeStun",
+       "label": "Atraso do efeito",
+       "value": "3s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "{{h:Efeitos da Desaceleração Mística}}",
+     "main": [],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Mystic Slow"
+   ],
+   "upgradesTo": []
+  },
+  "Long Range": {
+   "name": "Long Range",
+   "namePt": "Longo Alcance",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusAttackRangePercent",
+       "label": "Dist. até redução de dano",
+       "value": "+8%",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.75m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta o {{h:dano bélico}} contra alvos {{h:além da distância mínima}}.",
+     "main": [
+      {
+       "key": "LongRangeBonusWeaponPower",
+       "label": "Dano bélico",
+       "value": "+40%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "LongRangeBonusWeaponPowerMinRange",
+       "label": "Distância mínima",
+       "value": "15m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Sharpshooter",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp"
+    }
+   ]
+  },
+  "Lucky Shot": {
+   "name": "Lucky Shot",
+   "namePt": "Disparo de Sorte",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "As suas balas têm chance de serem fortalecidas, causando {{h:dano bélico adicional}} contra o alvo.\n{{d:O dano adicional nunca é crítico.}}",
+     "main": [
+      {
+       "key": "CritDamagePercent",
+       "label": "Dano bélico adicional",
+       "value": "+100%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "ProcChance",
+       "label": "Chance de ocorrer",
+       "value": "25%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Magic Carpet": {
+   "name": "Magic Carpet",
+   "namePt": "Tapete Mágico",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/magic_carpet.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusAbilityDurationPercent",
+       "label": "Duração das habilidades",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+125",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+14",
+       "conditional": false
+      },
+      {
+       "key": "GravityScale",
+       "label": "Escala da gravidade",
+       "value": "-15%",
+       "conditional": false
+      },
+      {
+       "key": "AirControlPercent",
+       "label": "Controle aéreo",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Invoca um tapete mágico, que {{h:levará você voando}} para longe. Durante o voo, você fica imune a desacelerações, mas realizar qualquer ação removerá o tapete. {{d:\nNão pode usar habilidades enquanto invoca o tapete.}}",
+     "main": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "12s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "FlyMoveSpeed",
+       "label": "Velocidade aérea adicional",
+       "value": "+7m",
+       "conditional": true
+      },
+      {
+       "key": "SummonDuration",
+       "label": "Duração da invocação",
+       "value": "1.3s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 32
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Majestic Leap": {
+   "name": "Majestic Leap",
+   "namePt": "Salto Majestoso",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/majestic_leap.webp",
+   "sections": [
+    {
+     "type": "active",
+     "text": "{{h:Lança-se}} no ar, ganhando uma {{h:barreira}}. Enquanto estiver no ar, use novamente para cair mais rápido.\n{{d:Não pode ser usado por 5s após sofrer ataques de heróis inimigos.}}",
+     "main": [
+      {
+       "key": "CombatBarrier",
+       "label": "Barreira",
+       "value": "200",
+       "conditional": true
+      },
+      {
+       "key": "InterruptCooldown",
+       "label": "Recarga quando interrompida",
+       "value": "5s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BarrierDuration",
+       "label": "Duração da barreira",
+       "value": "8s",
+       "conditional": false
+      },
+      {
+       "key": "AirControlPercentBarrier",
+       "label": "Controle aéreo",
+       "value": "+50%",
+       "conditional": true
+      }
+     ],
+     "cooldown": 45
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Melee Charge": {
+   "name": "Melee Charge",
+   "namePt": "Golpe Carregado",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "MeleeDistanceScale",
+       "label": "Distância do golpe pesado",
+       "value": "+50%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusMeleeDamagePercent",
+       "label": "Dano de golpes",
+       "value": "+10%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+6%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O seu próximo {{h:golpe pesado}} contra um inimigo {{h:causa dano adicional}}.",
+     "main": [
+      {
+       "key": "BonusHeavyMeleeDamage",
+       "label": "Dano pesado adicional",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": 5
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Crushing Fists",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp"
+    }
+   ]
+  },
+  "Melee Lifesteal": {
+   "name": "Melee Lifesteal",
+   "namePt": "Punhos Vampíricos",
+   "slot": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusMeleeDamagePercent",
+       "label": "Dano de golpes",
+       "value": "+12%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "O seu próximo {{h:golpe}} {{h:cura você}}. {{d:\nEssa cura é 30% eficaz contra unidades não heroicas.\nTempo de recarga 1.5 vezes maior quando ativada por golpes leves.}}",
+     "main": [
+      {
+       "key": "LifestrikeHeal",
+       "label": "Cura por golpe",
+       "value": "100",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": 8
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Lifestrike",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp"
+    }
+   ]
+  },
+  "Mercurial Magnum": {
+   "name": "Mercurial Magnum",
+   "namePt": "Magnum Mercurial",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+20%",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+7",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Fortalece a habilidade infundida ao longo do tempo, concedendo dano espiritual adicional, taxa de disparo adicional e {{h:recarregamento da arma}} quando usada. Até recarregar a arma, as suas {{h:balas causam dano espiritual adicional}} com base no seu poder espiritual.",
+     "main": [
+      {
+       "key": "BulletsBonusMagicDamage",
+       "label": "Dano balístico base",
+       "value": "+20%",
+       "conditional": false
+      },
+      {
+       "key": "Damage",
+       "label": "Dano",
+       "value": "60",
+       "conditional": false
+      },
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+22%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AmmoReloadPercent",
+       "label": "Balas recarregadas",
+       "value": "100%",
+       "conditional": false
+      },
+      {
+       "key": "AbilityChargeUpTime",
+       "label": "Tempo até potência máxima",
+       "value": "14s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 15
+    }
+   ],
+   "components": [
+    "Quicksilver Reload"
    ],
    "upgradesTo": []
   },
@@ -1416,6 +4959,7 @@
      "cooldown": 24
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Monster Rounds": {
@@ -1454,12 +4998,412 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": [
     {
      "name": "Cultist Sacrifice",
      "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp"
     }
    ]
+  },
+  "Mystic Burst": {
+   "name": "Mystic Burst",
+   "namePt": "Explosão Mística",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Fortalece ao longo do tempo, concedendo dano espiritual adicional e atribuindo dano adicional a habilidades que causarem mais de {{h:80}} de dano.",
+     "main": [
+      {
+       "key": "Damage",
+       "label": "Dano adicional",
+       "value": "40",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityChargeUpTime",
+       "label": "Tempo até potência máxima",
+       "value": "14s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 14
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Tankbuster",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp"
+    }
+   ]
+  },
+  "Mystic Expansion": {
+   "name": "Mystic Expansion",
+   "namePt": "Expansão Mística",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Infunde uma habilidade para aumentar o seu {{h:alcance}} e {{h:raio de efeito}}.",
+     "main": [
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Greater Expansion",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp"
+    },
+    {
+     "name": "Ballistic Enchantment",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp"
+    }
+   ]
+  },
+  "Mystic Regeneration": {
+   "name": "Mystic Regeneration",
+   "namePt": "Regeneração Mística",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+50",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Causar dano espiritual a heróis inimigos concede regeneração adicional a você. Acumulável ao causar dano contra diferentes heróis.",
+     "main": [
+      {
+       "key": "Regeneration",
+       "label": "Regeneração",
+       "value": "4 /s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "RegenerationDuration",
+       "label": "Duração da regeneração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Radiant Regeneration",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp"
+    }
+   ]
+  },
+  "Mystic Reverb": {
+   "name": "Mystic Reverb",
+   "namePt": "Reverberação Mística",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reverb.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Infunde uma habilidade, concedendo-lhe {{h:roubo de vida}}, aplicação de {{h:desaceleração}} aos alvos atingidos e uma nova instância de dano {{h:proporcional ao dano causado}} contra inimigos ao redor do alvo após um breve atraso.",
+     "main": [
+      {
+       "key": "TechDamagePercent",
+       "label": "Dano",
+       "value": "50%",
+       "conditional": true
+      },
+      {
+       "key": "ImbueAbilityLifesteal",
+       "label": "Roubo de vida",
+       "value": "+22 %",
+       "conditional": false
+      },
+      {
+       "key": "MovementSpeedSlow",
+       "label": "Velocidade de movimento",
+       "value": "-32%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "Radius",
+       "label": "Raio",
+       "value": "16m",
+       "conditional": false
+      },
+      {
+       "key": "DelayDuration",
+       "label": "Atraso",
+       "value": "3s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 6.25
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Mystic Shot": {
+   "name": "Mystic Shot",
+   "namePt": "Disparo Místico",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "SpiritPower",
+       "label": "Poder espiritual",
+       "value": "+7",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "A sua próxima bala causa dano espiritual adicional.",
+     "main": [
+      {
+       "key": "ProcBonusMagicDamage",
+       "label": "Dano espiritual",
+       "value": "+40",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": 8
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Mystic Slow": {
+   "name": "Mystic Slow",
+   "namePt": "Desaceleração Mística",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+50",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.75m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Reduz a {{h:velocidade de movimento}} do alvo sempre que ele sofre dano espiritual.",
+     "main": [
+      {
+       "key": "MovementSpeedSlow",
+       "label": "Velocidade de movimento",
+       "value": "-24%",
+       "conditional": true
+      },
+      {
+       "key": "GroundDashReductionPercent",
+       "label": "Distância do avanço",
+       "value": "-12%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "2s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Lightning Scroll",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp"
+    }
+   ]
+  },
+  "Mystic Vulnerability": {
+   "name": "Mystic Vulnerability",
+   "namePt": "Vulnerabilidade Mística",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Quando um inimigo sofre dano espiritual, a resistência espiritual dele é reduzida.",
+     "main": [
+      {
+       "key": "TechArmorDamageReduction",
+       "label": "Resist. espiritual",
+       "value": "-8%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Escalating Exposure",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp"
+    }
+   ]
+  },
+  "Opening Rounds": {
+   "name": "Opening Rounds",
+   "namePt": "Balas de Entrada",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusBulletSpeedPercent",
+       "label": "Veloc. das balas",
+       "value": "+60%",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+8%",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+7",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta o {{h:dano bélico}} contra {{h:inimigos que estejam com mais de 50% de vida}}.",
+     "main": [
+      {
+       "key": "BaseAttackDamagePercentBonus",
+       "label": "Dano bélico",
+       "value": "+25%",
+       "conditional": true
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "High-Velocity Rounds"
+   ],
+   "upgradesTo": []
   },
   "Phantom Strike": {
    "name": "Phantom Strike",
@@ -1523,6 +5467,7 @@
      "cooldown": 35
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Plated Armor": {
@@ -1568,7 +5513,282 @@
      "cooldown": 1
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Point Blank": {
+   "name": "Point Blank",
+   "namePt": "Queima-Roupa",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+75",
+       "conditional": false
+      },
+      {
+       "key": "MeleeResistPercent",
+       "label": "Resist. a golpes",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Balas que atingirem alvos {{h:próximos}} causam {{h:dano bélico}} adicional e {{h:desaceleração de movimento}}.",
+     "main": [
+      {
+       "key": "CloseRangeBonusWeaponPower",
+       "label": "Dano bélico",
+       "value": "+50%",
+       "conditional": false
+      },
+      {
+       "key": "SlowPercent",
+       "label": "Vel. de mov.",
+       "value": "-20%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "SlowDuration",
+       "label": "Desaceleração",
+       "value": "2.5s",
+       "conditional": false
+      },
+      {
+       "key": "CloseRangeBonusDamageRange",
+       "label": "Distância máxima",
+       "value": "15m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Close Quarters"
+   ],
+   "upgradesTo": []
+  },
+  "Quicksilver Reload": {
+   "name": "Quicksilver Reload",
+   "namePt": "Recarregamento Célere",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Fortalece a habilidade infundida ao longo do tempo, concedendo dano espiritual adicional, taxa de disparo adicional e {{h:recarregamento de balas}} quando usada.",
+     "main": [
+      {
+       "key": "Damage",
+       "label": "Dano",
+       "value": "44",
+       "conditional": false
+      },
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+10%",
+       "conditional": false
+      },
+      {
+       "key": "AmmoReloadPercent",
+       "label": "Balas recarregadas",
+       "value": "100%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityChargeUpTime",
+       "label": "Tempo até potência máxima",
+       "value": "18s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 18
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Mercurial Magnum",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp"
+    }
+   ]
+  },
+  "Radiant Regeneration": {
+   "name": "Radiant Regeneration",
+   "namePt": "Regeneração Irradiante",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+90",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Causar dano espiritual a heróis inimigos concede regeneração adicional a você. Acumulável ao causar dano contra diferentes heróis.",
+     "main": [
+      {
+       "key": "Regeneration",
+       "label": "Regeneração",
+       "value": "4 /s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "RegenerationDuration",
+       "label": "Duração da regeneração",
+       "value": "7s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 6
+    },
+    {
+     "text": "Enquanto estiver em combate, {{h:cura}} e concede {{h:velocidade de movimento}} adicional brevemente ao usar uma habilidade.",
+     "main": [
+      {
+       "key": "HealingPerCast",
+       "label": "Cura ao usar hab.",
+       "value": "40",
+       "conditional": false
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+1.75m",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "3s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 6
+    }
+   ],
+   "components": [
+    "Mystic Regeneration"
+   ],
+   "upgradesTo": []
+  },
+  "Rapid Recharge": {
+   "name": "Rapid Recharge",
+   "namePt": "Recarga Rápida",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusAbilityCharges",
+       "label": "Carga(s) para as habilidades",
+       "value": "+2",
+       "conditional": false
+      },
+      {
+       "key": "CooldownBetweenChargeReduction",
+       "label": "Redução do tempo entre cargas",
+       "value": "+30%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "CooldownReductionOnChargedAbilities",
+       "label": "Redução de recarga para habilidades com cargas",
+       "value": "+14%",
+       "conditional": false
+      },
+      {
+       "key": "BonusSpiritForChargedAbilities",
+       "label": "Poder espiritual para habilidades com cargas",
+       "value": "+14",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extra Charge"
+   ],
+   "upgradesTo": []
+  },
+  "Rapid Rounds": {
+   "name": "Rapid Rounds",
+   "namePt": "Balas Rápidas",
+   "slot": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+9%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Burst Fire",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp"
+    },
+    {
+     "name": "Swift Striker",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp"
+    }
+   ]
   },
   "Reactive Barrier": {
    "name": "Reactive Barrier",
@@ -1613,6 +5833,9 @@
      ],
      "cooldown": 55
     }
+   ],
+   "components": [
+    "Grit"
    ],
    "upgradesTo": [
     {
@@ -1683,6 +5906,145 @@
      "cooldown": null
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Recharging Rush": {
+   "name": "Recharging Rush",
+   "namePt": "Recarregamento Revigorante",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+20%",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "Causar dano bélico significativo reabastece uma carga de {{h:cada uma das suas habilidades com cargas}}.",
+     "main": [
+      {
+       "key": "DamageThreshold",
+       "label": "Limiar de dano",
+       "value": "200",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "DamageWindow",
+       "label": "Janela de tempo",
+       "value": "3.5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 25
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Refresher": {
+   "name": "Refresher",
+   "namePt": "Restaurador",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/refresher.webp",
+   "sections": [
+    {
+     "type": "active",
+     "text": "{{h:Recarrega}} todas as suas habilidades e {{h:restaura todas as suas cargas}}.",
+     "main": [],
+     "rest": [],
+     "cooldown": 300
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Rescue Beam": {
+   "name": "Rescue Beam",
+   "namePt": "Feixe de Resgate",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rescue_beam.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.75m",
+       "conditional": false
+      },
+      {
+       "key": "TechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+6%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "{{h:Cura}} o herói aliado alvo e você proporcionalmente à {{h:vida máxima}}. Uma vez por uso, você pode {{h:puxar}} o alvo até você. Pode ser usado em si mesmo.",
+     "main": [
+      {
+       "key": "HealPercentAmount",
+       "label": "Cura",
+       "value": "20%",
+       "conditional": false
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+0m",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityChannelTime",
+       "label": "Canalização",
+       "value": "2.5s",
+       "conditional": false
+      },
+      {
+       "key": "AbilityCastRange",
+       "label": "Alcance de uso",
+       "value": "35m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 60
+    }
+   ],
+   "components": [
+    "Healing Rite"
+   ],
    "upgradesTo": []
   },
   "Restorative Locket": {
@@ -1735,6 +6097,52 @@
      "cooldown": 20
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Restorative Shot": {
+   "name": "Restorative Shot",
+   "namePt": "Disparo Restaurador",
+   "slot": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+6%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "A sua próxima bala {{h:curará}} você com base no alvo atingido.",
+     "main": [
+      {
+       "key": "HealFromHero",
+       "label": "Cura por heróis",
+       "value": "50",
+       "conditional": false
+      },
+      {
+       "key": "HealFromNPC",
+       "label": "Cura por não heróis e orbes",
+       "value": "20",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": 6
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Return Fire": {
@@ -1787,6 +6195,59 @@
      "cooldown": 23
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Ricochet": {
+   "name": "Ricochet",
+   "namePt": "Ricochete",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+18%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "text": "As suas balas {{h:ricocheteiam}} nos inimigos próximos ao alvo, {{h:aplicando qualquer efeito da bala}} e {{h:causando parte do dano original}}.",
+     "main": [
+      {
+       "key": "RicochetDamagePercent",
+       "label": "Dano ricocheteado",
+       "value": "65%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "RicochetTargets",
+       "label": "Ricocheteadas",
+       "value": "2",
+       "conditional": false
+      },
+      {
+       "key": "RicochetRadius",
+       "label": "Alcance do ricochete",
+       "value": "13m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Rusted Barrel": {
@@ -1851,12 +6312,250 @@
      "cooldown": 16
     }
    ],
+   "components": [],
    "upgradesTo": [
     {
      "name": "Disarming Hex",
      "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/disarming_hex.webp"
     }
    ]
+  },
+  "Scourge": {
+   "name": "Scourge",
+   "namePt": "Flagelo",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/scourge.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+100",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Aplica {{h:resistência espiritual}}, {{h:resistência a malefícios}} e uma aura a um aliado-alvo, causando {{h: dano espiritual}} aos inimigos com base na vida máxima deles. Reduz os malefícios que atualmente afligem o alvo.\nPode ser usado em si mesmo.",
+     "main": [
+      {
+       "key": "MaxHealthPercentAsDPS",
+       "label": "Vida máxima por segundo",
+       "value": "2.3%",
+       "conditional": false
+      },
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+40%",
+       "conditional": true
+      },
+      {
+       "key": "StatusResistancePercent",
+       "label": "Resist. a malefícios",
+       "value": "+20%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "10s",
+       "conditional": false
+      },
+      {
+       "key": "AbilityCastRange",
+       "label": "Alcance de uso",
+       "value": "35m",
+       "conditional": false
+      },
+      {
+       "key": "AuraRadius",
+       "label": "Raio",
+       "value": "10m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 35
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Shadow Weave": {
+   "name": "Shadow Weave",
+   "namePt": "Trama Sombria",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/shadow_weave.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+5",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+2m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Torna-se {{h:furtivo}}. Sempre que sofrer dano durante a furtividade, você é revelado brevemente.\nAtacar ou usar uma habilidade interromperá a furtividade e iniciará uma {{h:emboscada}}, aumentando temporariamente o seu {{h:dano bélico}} e o {{h:poder espiritual}}.",
+     "main": [
+      {
+       "key": "AbilityDuration",
+       "label": "Furtividade",
+       "value": "13s",
+       "conditional": false
+      },
+      {
+       "key": "AmbushBonusWeaponDamage",
+       "label": "Dano bélico",
+       "value": "+50%",
+       "conditional": true
+      },
+      {
+       "key": "AmbushBonusTechPower",
+       "label": "Poder espiritual",
+       "value": "+25",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "SpottedRadius",
+       "label": "Raio de detecção",
+       "value": "20m",
+       "conditional": false
+      },
+      {
+       "key": "InvisMoveSpeedMod",
+       "label": "Vel. de corrida invis.",
+       "value": "+5m",
+       "conditional": false
+      },
+      {
+       "key": "AmbushDuration",
+       "label": "Emboscada",
+       "value": "5s",
+       "conditional": false
+      },
+      {
+       "key": "AmbushBuildUpDuration",
+       "label": "Tempo até emboscada máx.",
+       "value": "6s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 37
+    }
+   ],
+   "components": [
+    "Sprint Boots"
+   ],
+   "upgradesTo": []
+  },
+  "Sharpshooter": {
+   "name": "Sharpshooter",
+   "namePt": "Tiro de Elite",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusAttackRangePercent",
+       "label": "Dist. até redução de dano",
+       "value": "+18%",
+       "conditional": false
+      },
+      {
+       "key": "BonusZoomPercent",
+       "label": "Aprox. da arma",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusBulletSpeedPercent",
+       "label": "Veloc. das balas",
+       "value": "+60%",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+10%",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+1.0m",
+       "conditional": false
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "-0.7m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta o {{h:dano bélico}} contra alvos {{h:além da distância mínima}}.",
+     "main": [
+      {
+       "key": "LongRangeBonusWeaponPower",
+       "label": "Dano bélico",
+       "value": "+60%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "LongRangeBonusWeaponPowerMinRange",
+       "label": "Distância mínima",
+       "value": "15m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "High-Velocity Rounds",
+    "Long Range"
+   ],
+   "upgradesTo": []
   },
   "Silence Wave": {
    "name": "Silence Wave",
@@ -1902,6 +6601,7 @@
      "cooldown": 42
     }
    ],
+   "components": [],
    "upgradesTo": []
   },
   "Silencer": {
@@ -1968,7 +6668,117 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Siphon Bullets": {
+   "name": "Siphon Bullets",
+   "namePt": "Balas Absorventes",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "As suas balas temporariamente {{h:roubam vida máxima}} dos inimigos. A vida roubada é restaurada aos inimigos ao término do efeito.",
+     "main": [
+      {
+       "key": "HealthStealPctHero",
+       "label": "Roubo de vida máxima",
+       "value": "2.5%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "StealDuration",
+       "label": "Duração do roubo",
+       "value": "17s",
+       "conditional": false
+      },
+      {
+       "key": "ProcCooldown",
+       "label": "Frequência máx.",
+       "value": "1.2s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Slowing Bullets": {
+   "name": "Slowing Bullets",
+   "namePt": "Balas Desaceleradoras",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/slowing_bullets.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Atingir um inimigo com disparos aplica um efeito que, quando carregado, {{h:desacelera o movimento}}.",
+     "main": [
+      {
+       "key": "SlowPercent",
+       "label": "Vel. de mov.",
+       "value": "-24%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "GroundDashReductionPercent",
+       "label": "Distância do avanço",
+       "value": "-20%",
+       "conditional": true
+      },
+      {
+       "key": "SlowDuration",
+       "label": "Desaceleração",
+       "value": "3.5s",
+       "conditional": false
+      },
+      {
+       "key": "BuildUpPerShot",
+       "label": "Carga por disparo",
+       "value": "0.7%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Weighted Shots",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weighted_shots.webp"
+    }
+   ]
   },
   "Slowing Hex": {
    "name": "Slowing Hex",
@@ -2026,6 +6836,7 @@
      "cooldown": 29
     }
    ],
+   "components": [],
    "upgradesTo": [
     {
      "name": "Vortex Web",
@@ -2090,6 +6901,68 @@
      "cooldown": 9
     }
    ],
+   "components": [
+    "Debuff Reducer"
+   ],
+   "upgradesTo": []
+  },
+  "Spellslinger": {
+   "name": "Spellslinger",
+   "namePt": "Balística Arcana",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spell_slinger.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "CooldownReduction",
+       "label": "Redução da recarga de habilidades",
+       "value": "+5%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Quando em combate, sempre que você usar uma habilidade ou item, ganha um efeito acumulável que aprimora a sua taxa de disparo e velocidade de recarregamento.\n{{d:Cada acúmulo reinicia a duração.}}",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+11%",
+       "conditional": false
+      },
+      {
+       "key": "ReloadSpeedMultipler",
+       "label": "Recarregamento",
+       "value": "-10%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "6",
+       "conditional": false
+      },
+      {
+       "key": "BuffDuration",
+       "label": "Duração do efeito",
+       "value": "18s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Spirit Burn": {
@@ -2160,6 +7033,139 @@
      "cooldown": null
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Spirit Lifesteal": {
+   "name": "Spirit Lifesteal",
+   "namePt": "Roubo de Vida Espiritual",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+15%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+90",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+8",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Leech",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp"
+    },
+    {
+     "name": "Spiritual Overflow",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp"
+    },
+    {
+     "name": "Infuser",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp"
+    }
+   ]
+  },
+  "Spirit Rend": {
+   "name": "Spirit Rend",
+   "namePt": "Fenda Espiritual",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+75",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "As suas balas aplicam um malefício ao alvo que aumenta o {{h:dano espiritual}} e o {{h:roubo de vida espiritual}} contra ele.",
+     "main": [
+      {
+       "key": "TechArmorDamageReduction",
+       "label": "Resist. espiritual",
+       "value": "-8%",
+       "conditional": true
+      },
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+10%",
+       "conditional": true
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Acertar {{h:tiros na cabeça}} do alvo reduz a {{h:resistência espiritual}} ainda mais.",
+     "main": [
+      {
+       "key": "MagicResistReduction",
+       "label": "Resistência espiritual ao atirar na cabeça",
+       "value": "-7%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "DebuffDuration",
+       "label": "Duração",
+       "value": "8s",
+       "conditional": false
+      },
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "4",
+       "conditional": false
+      },
+      {
+       "key": "ProcCooldown",
+       "label": "Frequência máx.",
+       "value": "2s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Spirit Shredder"
+   ],
    "upgradesTo": []
   },
   "Spirit Resilience": {
@@ -2206,7 +7212,72 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Spirit Sap": {
+   "name": "Spirit Sap",
+   "namePt": "Exaustor Espiritual",
+   "slot": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_sap.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+50",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Alveja um inimigo, {{h:reduzindo a resistência espiritual}} e o {{h:poder espiritual}}.",
+     "main": [
+      {
+       "key": "MagicResistReduction",
+       "label": "Resist. espiritual",
+       "value": "-9%",
+       "conditional": true
+      },
+      {
+       "key": "TechPowerReduction",
+       "label": "Poder espiritual",
+       "value": "-30",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "12s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityCastRange",
+       "label": "Alcance de uso",
+       "value": "35m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 22
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Focus Lens",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/focus_lens.webp"
+    }
+   ]
   },
   "Spirit Shielding": {
    "name": "Spirit Shielding",
@@ -2270,6 +7341,300 @@
      "cooldown": 45
     }
    ],
+   "components": [
+    "Grit"
+   ],
+   "upgradesTo": []
+  },
+  "Spirit Shredder": {
+   "name": "Spirit Shredder",
+   "namePt": "Rompe-Espíritos",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spirit_shredder_bullets.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "As suas balas aplicam um malefício ao alvo que aumenta o {{h:dano espiritual}} e o {{h:roubo de vida espiritual}} contra ele.",
+     "main": [
+      {
+       "key": "TechArmorDamageReduction",
+       "label": "Resist. espiritual",
+       "value": "-8%",
+       "conditional": true
+      },
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+10%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "DebuffDuration",
+       "label": "Duração",
+       "value": "8s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Spirit Rend",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp"
+    }
+   ]
+  },
+  "Spirit Snatch": {
+   "name": "Spirit Snatch",
+   "namePt": "Roubo Espiritual",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusMeleeDamagePercent",
+       "label": "Dano de golpes",
+       "value": "+7%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+75",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Ao atingir um herói inimigo com um {{h:golpe leve ou pesado}}, esse golpe causa dano espiritual adicional e rouba parte da {{h:resistência espiritual}} e {{h:poder espiritual}} do alvo.{{d:\nOs efeitos são reduzidos em 30% quando ativados por golpes leves.}}",
+     "main": [
+      {
+       "key": "SpiritDamage",
+       "label": "Dano espiritual",
+       "value": "50",
+       "conditional": false
+      },
+      {
+       "key": "TechArmorGain",
+       "label": "Roubo de resist. espiritual",
+       "value": "12%",
+       "conditional": true
+      },
+      {
+       "key": "TechPowerGain",
+       "label": "Roubo de poder espiritual",
+       "value": "25",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "10s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 6
+    }
+   ],
+   "components": [
+    "Spirit Strike"
+   ],
+   "upgradesTo": []
+  },
+  "Spirit Strike": {
+   "name": "Spirit Strike",
+   "namePt": "Golpe Espiritual",
+   "slot": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Ao atingir um herói inimigo com um {{h:golpe leve ou pesado}}, esse golpe causa dano espiritual adicional e reduz a {{h:resistência espiritual}} do alvo.{{d:\nTempo de recarga 2 vezes maior quando ativada por golpes leves.}}",
+     "main": [
+      {
+       "key": "SpiritDamage",
+       "label": "Dano espiritual",
+       "value": "40",
+       "conditional": false
+      },
+      {
+       "key": "TechArmorDamageReduction",
+       "label": "Resist. espiritual",
+       "value": "-6%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "6s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 8
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Spirit Snatch",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp"
+    }
+   ]
+  },
+  "Spiritual Overflow": {
+   "name": "Spiritual Overflow",
+   "namePt": "Transcendência Espiritual",
+   "slot": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusAbilityDurationPercent",
+       "label": "Duração das habilidades",
+       "value": "+13%",
+       "conditional": false
+      },
+      {
+       "key": "AbilityLifestealPercentHero",
+       "label": "Roubo espiritual",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+90",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+8",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Concede {{h:taxa de disparo}}, {{h:poder espiritual}} e {{h:roubo de vida espiritual}} adicionais sempre que {{h:carregar o efeito}} ao atirar em heróis.",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+25%",
+       "conditional": false
+      },
+      {
+       "key": "BonusSpirit",
+       "label": "Poder espiritual",
+       "value": "+30",
+       "conditional": false
+      },
+      {
+       "key": "BonusSpiritLifesteal",
+       "label": "Roubo de vida espiritual",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BuildUpPerShot",
+       "label": "Carga por disparo",
+       "value": "1.08%",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "15s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Spirit Lifesteal"
+   ],
+   "upgradesTo": []
+  },
+  "Split Shot": {
+   "name": "Split Shot",
+   "namePt": "Disparo Dividido",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
+   "sections": [
+    {
+     "type": "active",
+     "text": "A sua arma realiza {{h:disparos múltiplos}}.\nAtingir mais de um herói por ataque concederá um {{h:acúmulo de dano bélico adicional}}.\n{{d:Cada alvo só pode ser atingido uma vez por disparo múltiplo.}}",
+     "main": [
+      {
+       "key": "BulletSplitShot",
+       "label": "Disparos realizados",
+       "value": "5",
+       "conditional": true
+      },
+      {
+       "key": "WeaponDamagePerStack",
+       "label": "Dano bélico por acúmulo",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusShotsDuration",
+       "label": "Duração do efeito",
+       "value": "5s",
+       "conditional": false
+      },
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "5",
+       "conditional": false
+      },
+      {
+       "key": "WeaponDamageBonusDuration",
+       "label": "Duração do acúmulo",
+       "value": "12s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 27
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Sprint Boots": {
@@ -2302,6 +7667,7 @@
      "cooldown": null
     }
    ],
+   "components": [],
    "upgradesTo": [
     {
      "name": "Trophy Collector",
@@ -2384,6 +7750,143 @@
      "cooldown": 6
     }
    ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Stamina Mastery": {
+   "name": "Stamina Mastery",
+   "namePt": "Revigoração",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "Stamina",
+       "label": "Vigor",
+       "value": "+2",
+       "conditional": false
+      },
+      {
+       "key": "StaminaCooldownReduction",
+       "label": "Recuperação de vigor",
+       "value": "+18%",
+       "conditional": false
+      },
+      {
+       "key": "AirMoveIncreasePercent",
+       "label": "Distância do pulo e avanço aéreo",
+       "value": "+23%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Permite um uso adicional de {{h:pulo aéreo}} ou {{h:avanço aéreo}} antes de tocar o chão.",
+     "main": [],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extra Stamina"
+   ],
+   "upgradesTo": []
+  },
+  "Superior Cooldown": {
+   "name": "Superior Cooldown",
+   "namePt": "Recarga Superior",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+4",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Reduz o {{h:tempo de recarga}} das suas habilidades.",
+     "main": [
+      {
+       "key": "CooldownReduction",
+       "label": "Redução da recarga de habilidades",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Compress Cooldown"
+   ],
+   "upgradesTo": [
+    {
+     "name": "Transcendent Cooldown",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp"
+    }
+   ]
+  },
+  "Superior Duration": {
+   "name": "Superior Duration",
+   "namePt": "Duração Superior",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+8%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Aumenta a {{h:duração}} das suas habilidades e itens.",
+     "main": [
+      {
+       "key": "BonusAbilityDurationPercent",
+       "label": "Duração das habilidades",
+       "value": "+28%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Duration Extender"
+   ],
    "upgradesTo": []
   },
   "Suppressor": {
@@ -2434,6 +7937,89 @@
      "rest": [],
      "cooldown": null
     }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Surge of Power": {
+   "name": "Surge of Power",
+   "namePt": "Surto de Poder",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "Infunde uma habilidade com {{h:poder espiritual permanente}}. Ao usá-la, concede {{h:aceleração de movimento}} e manutenção da velocidade enquanto estiver atacando.",
+     "main": [
+      {
+       "key": "ImbuedTechPower",
+       "label": "Poder espiritual da habilidade infundida",
+       "value": "+28",
+       "conditional": false
+      },
+      {
+       "key": "FireRateBonus",
+       "label": "Taxa de disparo adicional",
+       "value": "20%",
+       "conditional": true
+      },
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. de mov.",
+       "value": "+1.75m",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "MovementSpeedBonusDuration",
+       "label": "Duração da aceleração",
+       "value": "8s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 14
+    }
+   ],
+   "components": [
+    "Extra Spirit"
+   ],
+   "upgradesTo": []
+  },
+  "Swift Striker": {
+   "name": "Swift Striker",
+   "namePt": "Artilharia Rápida",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "+20%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.75m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Rapid Rounds"
    ],
    "upgradesTo": []
   },
@@ -2487,6 +8073,153 @@
      "cooldown": 14
     }
    ],
+   "components": [
+    "Mystic Burst"
+   ],
+   "upgradesTo": []
+  },
+  "Tesla Bullets": {
+   "name": "Tesla Bullets",
+   "namePt": "Balas de Tesla",
+   "slot": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp",
+   "sections": [
+    {
+     "type": "passive",
+     "text": "As suas balas têm chance de {{h:causar um choque elétrico}} ao seu alvo. O {{h:choque}} viaja para um inimigo próximo.",
+     "main": [
+      {
+       "key": "DamagePerChain",
+       "label": "Dano elétrico",
+       "value": "33",
+       "conditional": false
+      },
+      {
+       "key": "ProcChance",
+       "label": "Chance de ocorrer",
+       "value": "15%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "ProcCooldown",
+       "label": "Frequência máx.",
+       "value": "0.2s",
+       "conditional": false
+      },
+      {
+       "key": "ChainCount",
+       "label": "Máximo de saltos",
+       "value": "4",
+       "conditional": false
+      },
+      {
+       "key": "ChainRadius",
+       "label": "Raio do salto",
+       "value": "8m",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Capacitor",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp"
+    }
+   ]
+  },
+  "Titanic Magazine": {
+   "name": "Titanic Magazine",
+   "namePt": "Cartucho Titânico",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [
+      {
+       "key": "BonusClipSizePercent",
+       "label": "Munição máxima",
+       "value": "+100%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+14%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Extended Magazine"
+   ],
+   "upgradesTo": []
+  },
+  "Torment Pulse": {
+   "name": "Torment Pulse",
+   "namePt": "Pulso Atormentador",
+   "slot": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+100",
+       "conditional": false
+      },
+      {
+       "key": "MeleeResistPercent",
+       "label": "Resist. a golpes",
+       "value": "+22%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Periodicamente, causa dano espiritual aos dois inimigos mais próximos.",
+     "main": [
+      {
+       "key": "DamagePulseAmount",
+       "label": "Dano por pulso",
+       "value": "25",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "DamagePulseRadius",
+       "label": "Raio dos pulsos",
+       "value": "9m",
+       "conditional": false
+      }
+     ],
+     "cooldown": 1.4
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Toxic Bullets": {
@@ -2529,6 +8262,128 @@
      ],
      "cooldown": null
     }
+   ],
+   "components": [],
+   "upgradesTo": []
+  },
+  "Transcendent Cooldown": {
+   "name": "Transcendent Cooldown",
+   "namePt": "Recarga Transcendente",
+   "slot": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+4",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Reduz o {{h:tempo de recarga}} das suas habilidades e itens.",
+     "main": [
+      {
+       "key": "CooldownReduction",
+       "label": "Redução da recarga de habilidades",
+       "value": "+25%",
+       "conditional": false
+      },
+      {
+       "key": "ItemCooldownReduction",
+       "label": "Redução da recarga de itens",
+       "value": "+25%",
+       "conditional": false
+      }
+     ],
+     "rest": [],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Superior Cooldown"
+   ],
+   "upgradesTo": []
+  },
+  "Trophy Collector": {
+   "name": "Trophy Collector",
+   "namePt": "Troféus de Caça",
+   "slot": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "NonPlayerBonusWeaponPower",
+       "label": "Dano bélico contra não heróis",
+       "value": "-15%",
+       "conditional": false
+      },
+      {
+       "key": "BonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+2.0m",
+       "conditional": false
+      },
+      {
+       "key": "OutOfCombatHealthRegen",
+       "label": "Regeneração fora de combate",
+       "value": "+2",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Sempre que você {{h:matar ou ajudar a matar um herói}}, aumenta a sua {{h:velocidade de corrida}}, {{h:alcance de habilidades}} e {{h:geração passiva de almas}}. Este efeito é acumulável e não é perdido ao morrer.",
+     "main": [
+      {
+       "key": "StackingBonusSprintSpeed",
+       "label": "Velocidade de corrida",
+       "value": "+0.15m",
+       "conditional": false
+      },
+      {
+       "key": "StackingTechRangeMultiplier",
+       "label": "Alcance das habilidades",
+       "value": "+0.75%",
+       "conditional": false
+      },
+      {
+       "key": "StackingGoldPerMinute",
+       "label": "Almas por minuto",
+       "value": "16",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "MaxStacks",
+       "label": "Máximo de acúmulos",
+       "value": "16",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [
+    "Sprint Boots"
    ],
    "upgradesTo": []
   },
@@ -2575,6 +8430,147 @@
      "cooldown": 60
     }
    ],
+   "components": [
+    "Debuff Reducer"
+   ],
+   "upgradesTo": []
+  },
+  "Vampiric Burst": {
+   "name": "Vampiric Burst",
+   "namePt": "Rajada Vampírica",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BulletLifestealPercent",
+       "label": "Roubo balístico",
+       "value": "+15%",
+       "conditional": false
+      },
+      {
+       "key": "BulletResist",
+       "label": "Resist. balística",
+       "value": "+10%",
+       "conditional": false
+      },
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+100",
+       "conditional": false
+      },
+      {
+       "key": "BaseAttackDamagePercent",
+       "label": "Dano bélico",
+       "value": "+10%",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "active",
+     "text": "Concede {{h:roubo de vida}}, {{h:taxa de disparo}} e {{h:munição}}, que pode ultrapassar o tamanho máximo do cartucho.",
+     "main": [
+      {
+       "key": "ActiveBonusLifesteal",
+       "label": "Roubo de vida balístico",
+       "value": "75%",
+       "conditional": false
+      },
+      {
+       "key": "ActiveBonusFireRate",
+       "label": "Taxa de disparo",
+       "value": "34%",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "ActiveReloadPercent",
+       "label": "Munição",
+       "value": "+75%",
+       "conditional": false
+      },
+      {
+       "key": "AbilityDuration",
+       "label": "Duração",
+       "value": "5s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 30
+    }
+   ],
+   "components": [
+    "Bullet Lifesteal"
+   ],
+   "upgradesTo": []
+  },
+  "Veil Walker": {
+   "name": "Veil Walker",
+   "namePt": "Atravessador do Véu",
+   "slot": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+125",
+       "conditional": false
+      },
+      {
+       "key": "SpiritPower",
+       "label": "Poder espiritual",
+       "value": "+6",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Atravessar um {{h:véu cósmico}} concede {{h:furtividade}}, {{h:cura}} e aumento da {{h:velocidade de movimento}}.",
+     "main": [
+      {
+       "key": "BonusMoveSpeed",
+       "label": "Veloc. invisível",
+       "value": "3.5m",
+       "conditional": true
+      },
+      {
+       "key": "HealOnVeil",
+       "label": "Cura",
+       "value": "85",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "InvisDuration",
+       "label": "Duração da invisibilidade",
+       "value": "8s",
+       "conditional": false
+      }
+     ],
+     "cooldown": 15
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   },
   "Vortex Web": {
@@ -2645,6 +8641,9 @@
      "cooldown": 42
     }
    ],
+   "components": [
+    "Slowing Hex"
+   ],
    "upgradesTo": []
   },
   "Warp Stone": {
@@ -2683,7 +8682,60 @@
      "cooldown": 16
     }
    ],
+   "components": [],
    "upgradesTo": []
+  },
+  "Weakening Headshot": {
+   "name": "Weakening Headshot",
+   "namePt": "Tiro Desconcertante",
+   "slot": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weakening_headshot.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "BonusHealth",
+       "label": "Vida adicional",
+       "value": "+60",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "type": "passive",
+     "text": "Acertar um {{h:tiro na cabeça}} reduz a {{h:resistência balística}} do alvo.",
+     "main": [
+      {
+       "key": "BulletResistReduction",
+       "label": "Resist. balística",
+       "value": "-12%",
+       "conditional": true
+      }
+     ],
+     "rest": [
+      {
+       "key": "DebuffDuration",
+       "label": "Duração",
+       "value": "12s",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    }
+   ],
+   "components": [],
+   "upgradesTo": [
+    {
+     "name": "Crippling Headshot",
+     "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crippling_headshot.webp"
+    }
+   ]
   },
   "Weapon Shielding": {
    "name": "Weapon Shielding",
@@ -2746,6 +8798,9 @@
      ],
      "cooldown": 35
     }
+   ],
+   "components": [
+    "Grit"
    ],
    "upgradesTo": []
   },
@@ -2824,6 +8879,61 @@
      "cooldown": null
     }
    ],
+   "components": [
+    "Slowing Bullets"
+   ],
+   "upgradesTo": []
+  },
+  "Witchmail": {
+   "name": "Witchmail",
+   "namePt": "Correntes do Bruxo",
+   "slot": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/witchmail.webp",
+   "sections": [
+    {
+     "type": "innate",
+     "text": "",
+     "main": [],
+     "rest": [
+      {
+       "key": "TechResist",
+       "label": "Resist. espiritual",
+       "value": "+22%",
+       "conditional": false
+      },
+      {
+       "key": "TechPower",
+       "label": "Poder espiritual",
+       "value": "+14",
+       "conditional": false
+      }
+     ],
+     "cooldown": null
+    },
+    {
+     "text": "Sofrer dano espiritual significativo de um inimigo reduz o {{h:tempo de recarga atual de uma habilidade aleatória}}.",
+     "main": [
+      {
+       "key": "CooldownReductionPerHit",
+       "label": "Redução de recargas por acerto",
+       "value": "4s",
+       "conditional": false
+      }
+     ],
+     "rest": [
+      {
+       "key": "DamageThreshold",
+       "label": "Limiar de dano",
+       "value": "75",
+       "conditional": false
+      }
+     ],
+     "cooldown": 1
+    }
+   ],
+   "components": [],
    "upgradesTo": []
   }
  }

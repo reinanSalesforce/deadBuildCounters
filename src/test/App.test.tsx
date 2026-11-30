@@ -5,6 +5,7 @@ import { App } from '../App';
 import { emptyTeams, nextEmptySlot } from '../components/compare/teams';
 import { heroes, heroImages, items, universal } from '../data';
 import { phaseOf } from '../data/phase';
+import { consumedBy, emptyBuild, parseBuild, placeItem, shiftItem, shopItems, summarize } from '../data/build';
 import { matchup, suggestItems, verdict } from '../data/compare';
 import { essentialGroups } from '../data/essentials';
 
@@ -22,6 +23,7 @@ HTMLDialogElement.prototype.close = function () {
 afterEach(() => {
   cleanup();
   window.location.hash = '';
+  localStorage.clear();
 });
 
 describe('dados', () => {
@@ -77,6 +79,31 @@ describe('pop-up de heróis', () => {
     expect(nextEmptySlot(teams, { side: 'theirs', index: 1 })).toEqual({ side: 'theirs', index: 0 });
     teams.theirs = ['Abrams', 'Seven'];
     expect(nextEmptySlot(teams, { side: 'theirs', index: 0 })).toBeNull();
+  });
+});
+
+describe('montador de build', () => {
+  it('tem todos os itens compráveis, sem o nível exclusivo do Street Brawl', () => {
+    expect(shopItems.length).toBeGreaterThan(150);
+    expect(Math.max(...shopItems.map((i) => i.tier))).toBe(4);
+  });
+
+  it('não soma duas vezes o componente de uma melhoria', () => {
+    const build = placeItem(placeItem(emptyBuild, 'Slowing Hex'), 'Vortex Web');
+    expect(consumedBy(build.items).get('Slowing Hex')).toBe('Vortex Web');
+    const { souls, owned } = summarize(build);
+    expect({ souls, owned }).toEqual({ souls: items['Vortex Web'].cost, owned: 1 });
+  });
+
+  it('coloca, reordena e lê builds salvas, inclusive no formato antigo', () => {
+    const build = placeItem(placeItem(emptyBuild, 'Healbane'), 'Metal Skin');
+    expect(placeItem(build, 'Metal Skin', 'Healbane').items).toEqual(['Metal Skin', 'Healbane']);
+    expect(shiftItem(build, 'Healbane', 1).items).toEqual(['Metal Skin', 'Healbane']);
+    expect(shiftItem(build, 'Healbane', -1)).toBe(build);
+    expect(placeItem(build, 'texto qualquer')).toBe(build);
+    expect(parseBuild('isso não é json')).toEqual(emptyBuild);
+    expect(parseBuild('{"items":["Healbane","Item Removido","Healbane"]}').items).toEqual(['Healbane']);
+    expect(parseBuild('{"sections":{"early":["Healbane"],"late":["Metal Skin"]}}').items).toEqual(['Healbane', 'Metal Skin']);
   });
 });
 
@@ -160,6 +187,35 @@ describe('App', () => {
     fireEvent.click(within(screen.getByRole('dialog')).getByRole('button', { name: 'Concluir' }));
     const section = screen.getByRole('region', { name: 'Comparar time' });
     expect(within(section).getByRole('button', { name: /Knockdown/ })).toBeTruthy();
+  });
+
+  it('monta uma build pelo + e por arrastar, e guarda no navegador', async () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: 'Montar build' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Adicionar item' }));
+
+    const shop = screen.getByRole('dialog');
+    fireEvent.change(within(shop).getByRole('searchbox', { name: 'Buscar item' }), { target: { value: 'maldicao anticura' } });
+    fireEvent.click(within(shop).getByRole('button', { name: /Healbane/, pressed: false }));
+
+    // Arrasta um segundo item da loja para a build.
+    fireEvent.change(within(shop).getByRole('searchbox', { name: 'Buscar item' }), { target: { value: 'metal skin' } });
+    const data: Record<string, string> = {};
+    const dataTransfer = {
+      setData: (type: string, value: string) => (data[type] = value),
+      getData: (type: string) => data[type],
+    };
+    fireEvent.dragStart(within(shop).getByRole('button', { name: /Metal Skin/ }), { dataTransfer });
+    fireEvent.drop(within(shop).getByRole('region', { name: 'Sua build' }), { dataTransfer });
+    fireEvent.click(within(shop).getByRole('button', { name: 'Concluir' }));
+
+    const board = screen.getByRole('region', { name: 'Itens da build' });
+    expect(within(board).getByRole('button', { name: 'Remover Healbane' })).toBeTruthy();
+    expect(within(board).getByRole('button', { name: 'Remover Metal Skin' })).toBeTruthy();
+    expect(localStorage.getItem('deadlock-build')).toContain('Metal Skin');
+
+    fireEvent.click(within(board).getByRole('button', { name: 'Remover Healbane' }));
+    expect(within(board).queryByRole('button', { name: 'Remover Healbane' })).toBeNull();
   });
 
   it('filtra os heróis pela busca', () => {

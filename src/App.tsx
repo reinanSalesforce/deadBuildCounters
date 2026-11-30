@@ -1,12 +1,15 @@
-import { useCallback, useState, type ChangeEvent } from 'react';
-import { LaneCompare } from './components/compare/LaneCompare';
-import { TeamCompare } from './components/compare/TeamCompare';
+import { lazy, Suspense, useCallback, useState, type ChangeEvent } from 'react';
 import { emptyTeams } from './components/compare/teams';
 import { Essentials } from './components/Essentials';
 import { HeroGrid } from './components/HeroGrid';
 import { HeroSection } from './components/HeroSection';
 import { fetchedAt, heroes, videoUrl } from './data';
 import { useHashHero } from './hooks/useHashHero';
+
+// Abas com dados próprios: o código só é baixado quando são abertas.
+const BuildPlanner = lazy(() => import('./components/builder/BuildPlanner').then((m) => ({ default: m.BuildPlanner })));
+const LaneCompare = lazy(() => import('./components/compare/LaneCompare').then((m) => ({ default: m.LaneCompare })));
+const TeamCompare = lazy(() => import('./components/compare/TeamCompare').then((m) => ({ default: m.TeamCompare })));
 
 const BUILD_SITES = [
   { label: 'Buildlocker', url: 'https://buildlocker.gg/builds/build-library' },
@@ -17,12 +20,13 @@ const BUILD_SITES = [
 
 const scrollTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
 
-// O endereço escolhe a aba: #universais, #line, #time ou os heróis (com o herói, se houver).
+// O endereço escolhe a aba: #universais, #line, #time, #build ou os heróis (com o herói, se houver).
 const TABS = [
   { hash: null, label: 'Heróis' },
   { hash: 'universais', label: 'Itens universais' },
   { hash: 'line', label: 'Comparar line' },
   { hash: 'time', label: 'Comparar time' },
+  { hash: 'build', label: 'Montar build' },
 ];
 
 const NAV_BUTTON = 'rounded-lg border border-line px-3 py-2 text-sm font-semibold hover:border-mint hover:text-mint';
@@ -87,8 +91,11 @@ export function App() {
 
       <main className="mx-auto max-w-6xl px-4 pt-6 pb-12">
         {tab === 'universais' && <Essentials onSelect={select} />}
-        {tab === 'line' && <LaneCompare teams={lane} onChange={setLane} />}
-        {tab === 'time' && <TeamCompare teams={team} onChange={setTeam} />}
+        <Suspense fallback={<p className="py-10 text-center text-muted">Carregando…</p>}>
+          {tab === 'line' && <LaneCompare teams={lane} onChange={setLane} />}
+          {tab === 'time' && <TeamCompare teams={team} onChange={setTeam} />}
+          {tab === 'build' && <BuildPlanner />}
+        </Suspense>
         {tab === null && (
           <>
             <div id="herois" className="scroll-mt-3 sm:scroll-mt-24">
