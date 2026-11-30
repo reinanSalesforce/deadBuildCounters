@@ -37,6 +37,8 @@ export interface Item {
   cost: number;
   icon: string;
   sections: Section[];
+  /** Itens que este consome ao ser comprado. */
+  components: string[];
   upgradesTo: { name: string; icon: string }[];
 }
 

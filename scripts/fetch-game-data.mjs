@@ -77,6 +77,7 @@ const toItem = (base) => {
     cost: base.cost,
     icon: icon(base),
     sections,
+    components: shop.filter((i) => (base.component_items ?? []).includes(i.class_name)).map((i) => i.name),
     upgradesTo: shop
       .filter((i) => (i.component_items ?? []).includes(base.class_name))
       .map((i) => ({ name: i.name, icon: icon(i) })),
@@ -87,8 +88,10 @@ const wanted = new Set([
   ...counters.universal.map((i) => i.name),
   ...counters.heroes.flatMap((h) => h.groups.flatMap((g) => g.items.map((i) => i.name))),
 ]);
+// Todos os itens compráveis, para o montador de build. O nível V é exclusivo do modo Street Brawl.
+const buyable = shop.filter((i) => i.item_tier <= 4).map((i) => i.name);
 const items = {};
-for (const name of [...wanted].sort()) {
+for (const name of [...new Set([...wanted, ...buyable])].sort()) {
   const base = byName.get(name);
   if (!base) throw new Error(`Item não encontrado na loja: ${name}`);
   items[name] = toItem(base);
@@ -105,4 +108,4 @@ writeFileSync(
   new URL('../src/data/game.json', import.meta.url),
   JSON.stringify({ fetchedAt: new Date().toISOString().slice(0, 10), heroImages, items }, null, 1),
 );
-console.log(`${Object.keys(heroImages).length} heróis, ${wanted.size} itens`);
+console.log(`${Object.keys(heroImages).length} heróis, ${Object.keys(items).length} itens`);
