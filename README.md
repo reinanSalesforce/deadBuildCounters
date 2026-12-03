@@ -70,3 +70,9 @@ Itens marcados com **?** foram deduzidos: o vídeo mostra na tela ou fala de for
 - Dá para clicar ou arrastar da loja, reordenar arrastando ou usar ‹ › (no celular não há arrastar).
 - A melhoria desconta o componente já comprado. A build fica salva só neste navegador.
 - O montador não limita a quantidade de itens como o jogo, e não tem os filtros do topo da loja do jogo.
+
+## Publicação (GitHub Pages)
+
+- O workflow `.github/workflows/deploy.yml` testa, gera o build e publica a cada envio para a `main`.
+- Endereço: https://reinansalesforce.github.io/deadBuildCounters/
+- Uma vez só, em **Settings → Pages**, escolha **Source: GitHub Actions**.
